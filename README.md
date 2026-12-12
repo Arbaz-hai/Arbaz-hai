@@ -1,200 +1,410 @@
-# 👋 Hi, I'm Arbaz 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Arbaz&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Arbaz Sheikh profile banner"/>
-</p>
+<!-- ================= HERO SECTION ================= -->
 
-<h3 align="center">AI/ML Engineer | Computer Vision Researcher | Open Source Contributor | Hackathon Mentor</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-powered+solutions;Exploring+Computer+Vision+%26+LLMs;Researching+Machine+Learning;Growing+Developer+Communities" alt="Animated introduction"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:172554,70:4338CA,100:06B6D4&text=ARBAZ%20SHEIKH&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Engineer%20%7C%20Researcher%20%7C%20Innovator&descAlignY=58&descSize=19"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arbaz-hai&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/arbaz-hai?label=Followers&style=flat-square&color=blue" alt="GitHub followers"/>
-  <img src="https://img.shields.io/badge/Focus-AI%2FML-0F766E?style=flat-square" alt="AI/ML focus"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=AI%2FML+Engineer;Building+Intelligent+AI+Products;Computer+Vision+%26+LLM+Researcher;Hackathon+Mentor+%26+Community+Founder;Turning+Research+Into+Real-World+Solutions" />
 
-<p align="center">
-  <b>🎓 B.Tech CSE @ GGSIPU</b> · <b>🤖 AI/ML Graduate Trainee @ VALAY</b><br/>
-  <b>💡 Innovation Ambassador · Ministry of Education's Innovation Cell</b>
-</p>
+<br/>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%"/>
 
-## 🚀 About Me
+<a href="https://github.com/Arbaz-hai">
+<img src="https://img.shields.io/github/followers/Arbaz-hai?style=for-the-badge&logo=github&color=4338CA&labelColor=0D1117"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Arbaz-hai&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-7C3AED?style=for-the-badge&labelColor=0D1117"/>
 
-- 🎓 Computer Science student at **GGSIPU** with a **CGPA of 9.03/10**.
-- 🤖 Working as an **AI/ML Graduate Trainee at VALAY**.
-- 🔬 Researching **Computer Vision, Semantic Segmentation, LLMs, and RAG systems**.
-- 📄 Research author with work spanning computer vision and graph learning.
-- 🏆 **Winner — IIT Delhi Hackathon 2025**.
-- 💡 **Innovation Ambassador** at the Ministry of Education's Innovation Cell.
-- 🌍 Founder of **Dev Hive Community**, connecting **2,000+ members across 5+ countries**.
-- 👨‍💻 Solved **600+ LeetCode problems**, ranking in the **Top 12%**.
-- 🤝 Interested in collaborating on AI, ML, NLP, Computer Vision, and LLM applications.
+<br/><br/>
 
-📫 **Email:** [arbazsince2004@gmail.com](mailto:arbazsince2004@gmail.com)
+<a href="https://www.linkedin.com/in/arbaz-sheikh-712408339">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:arbazsince2004@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Arbaz-hai?tab=repositories">
+<img src="https://img.shields.io/badge/Portfolio-Explore_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
----
+</div>
 
-## 🤝 Connect With Me
+<!-- ================= ABOUT ME ================= -->
 
-<p align="center">
-  <a href="https://github.com/Arbaz-hai">
-    <img src="https://img.shields.io/badge/GitHub-Arbaz--hai-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/arbaz-sheikh-712408339">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:arbazsince2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+## 🌌 About Me
 
----
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-## 🧠 Tech Stack
+- 🎓 B.Tech Computer Science & Engineering — GGSIPU
+- 🤖 Former AI/ML Graduate Trainee Intern at VALAY
+- 🔬 Computer Vision and Large Language Model Researcher
+- 🏆 IIT Delhi Hackathon Winner 2025
+- 👨‍🏫 National-level Hackathon Mentor
+- 💡 Innovation Ambassador — Ministry of Education's Innovation Cell
+- 🌍 Founder of Dev Hive Community
+- 📚 Research Author — 2 Research Papers
+- 🚀 Building intelligent, research-driven AI products
+
+<br clear="right"/>
+
+```python
+class Arbaz:
+    def __init__(self):
+        self.role = "AI/ML Engineer"
+        self.education = "B.Tech CSE"
+        self.languages = ["Python", "C++", "Java", "SQL"]
+        self.domains = [
+            "Computer Vision",
+            "Generative AI",
+            "Multimodal Retrieval",
+            "LLM Security",
+            "Backend Engineering"
+        ]
+        self.community = "Dev Hive"
+        self.mission = "Build AI that solves real problems"
+
+    def current_focus(self):
+        return ["AI Products", "Research", "Open Source"]
+```
+
+<!-- ================= IMPACT ================= -->
+
+## ⚡ Impact in Numbers
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h1>2K+</h1>
+Community Members
+</td>
+<td align="center" width="25%">
+<h1>600+</h1>
+DSA Problems
+</td>
+<td align="center" width="25%">
+<h1>50+</h1>
+Teams Mentored
+</td>
+<td align="center" width="25%">
+<h1>5+</h1>
+Countries Reached
+</td>
+</tr>
+<tr>
+<td align="center">
+<h1>2</h1>
+Research Papers
+</td>
+<td align="center">
+<h1>10</h1>
+Hackathon Finals
+</td>
+<td align="center">
+<h1>3</h1>
+Speaking Engagements
+</td>
+<td align="center">
+<h1>12%</h1>
+LeetCode Top Rank
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- ================= TECHNOLOGIES ================= -->
+
+## 🛠️ Technology Arsenal
+
+<div align="center">
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,sqlite&theme=light" alt="Python, Java, C++, and SQLite"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,sqlite&theme=dark"/>
 
-### Machine Learning & Computer Vision
+### Artificial Intelligence & Machine Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=light" alt="PyTorch, TensorFlow, and OpenCV"/>
-  <br/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-</p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
 
-### Backend, Tools & Platforms
+<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,docker,linux,git,github&theme=light" alt="FastAPI, Docker, Linux, Git, and GitHub"/>
-</p>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/Transformers-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLIP-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BLIP-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DINOv2-059669?style=for-the-badge"/>
 
-### Areas of Interest
+### Generative AI & Retrieval Systems
 
-`Deep Learning` · `Semantic Segmentation` · `Object Detection` · `LLMs` · `NLP` · `RAG` · `Anomaly Detection`
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BM25-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vector_Search-0891B2?style=for-the-badge"/>
 
----
+### Backend & Developer Tools
 
-## 🔥 Featured Projects
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode,postman&theme=dark"/>
 
-### 🏜️ 1. Off-Road Semantic Segmentation
+</div>
 
-**Tech:** Python · PyTorch · ResNet34
+<!-- ================= PROJECTS ================= -->
 
-- Developed an encoder–decoder model for semantic segmentation of off-road terrain.
-- Achieved **89.43% IoU**, as reported in the project results.
-- Applied data augmentation and GPU-optimized training to improve generalization.
+## 🚀 Featured AI Products
 
-### 🚀 2. Space Station Safety Object Detection
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** Python · PyTorch · YOLOv8 · OpenCV
+<h3 align="center">🌍 GeoSearch AI</h3>
 
-- Developed a real-time object detection pipeline for space-station safety scenarios.
-- Achieved **95% accuracy** on held-out test data.
-- Evaluated detection under varying lighting and noise conditions.
-
-### 🌐 3. AI-Powered Human Trafficking Route Mapping Platform
-
-**Tech:** NLP · spaCy · Transformers · Network Analysis
-
-- Developed an NLP pipeline to analyze dark-web advertisements and phone-record data.
-- Applied named entity recognition and relation extraction to map potential trafficking routes.
-- Created a domain-specific annotated dataset for transformer-model fine-tuning.
-
-### 🛡️ 4. Government Fraud Detection System
-
-**Tech:** Python · Scikit-learn · Machine Learning
-
-- Implemented Random Forest and Isolation Forest for anomaly detection.
-- Used anomaly scoring to identify potentially fraudulent or ghost beneficiaries.
-- Achieved **95.6% accuracy**, as reported in the project results.
-
-### 👗 5. ANN Fashion-MNIST Classification
-
-**Tech:** Python · PyTorch · Artificial Neural Networks
-
-- Built a multilayer neural network using ReLU activation, dropout, and the Adam optimizer.
-- Achieved **92.8% test accuracy**.
-- Analyzed the confusion matrix to investigate class-wise prediction errors.
-
----
-
-## 📄 Research
-
-### 1. Accuracy–Energy Trade-off Analysis of Lightweight Semantic Segmentation Models for Desert Off-Road Navigation
-
-Investigating the relationship between segmentation performance, inference speed, model complexity, and energy efficiency for off-road navigation.
-
-### 2. Comparative Analysis of Transformer Models for Prompt Injection Detection in Autonomous Large Language Model Agents
-
-Reviewing Comparative Analysis of Transformer Models for Prompt Injection Detection in Autonomous Large Language Model Agents
-
----
-
-## 🏆 Achievements & Community
-
-<p>
-  <img src="https://img.shields.io/badge/🏆_IIT_Delhi-Hackathon_Winner_2025-FFD700?style=flat-square" alt="IIT Delhi Hackathon winner"/>
-  <img src="https://img.shields.io/badge/💡_Innovation_Ambassador-MoE-2563EB?style=flat-square" alt="Innovation Ambassador"/>
-  <img src="https://img.shields.io/badge/📄_Research-2_Papers_Published-0F766E?style=flat-square" alt="Research papers"/>
-</p>
-
-- 🥇 Winner — IIT Delhi Hackathon 2025.
-- 📚 Two research papers Published, as reported in my research profile.
-- 👨‍💻 LeetCode Top 12% with 550+ problems solved.
-- 🎤 Three-time speaker.
-- 👨‍🏫 Three-time hackathon mentor.
-- 🏁 Finalist in 10 hackathons.
-- 🌍 Founder of Dev Hive Community, with 2,000+ members across 5+ countries.
-
----
-
-## 📊 GitHub Analytics
+<a href="https://github.com/Arbaz-hai/GeoSearch-AI">
+<img src="./assets/geosearch.svg" width="100%" alt="GeoSearch AI project illustration"/>
+</a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arbaz-hai&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" height="180" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arbaz-hai&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Most-used programming languages"/>
+<img src="https://img.shields.io/badge/Geospatial_AI-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Intelligent_Search-4338CA?style=flat-square"/>
 </p>
+
+An AI-powered project focused on geographic information discovery and intelligent geospatial search.
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arbaz-hai&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak"/>
+<a href="https://github.com/Arbaz-hai/GeoSearch-AI">
+<img src="https://img.shields.io/badge/Explore_Project-0D1117?style=for-the-badge&logo=github"/>
+</a>
 </p>
 
----
+</td>
+<td width="50%" valign="top">
 
+<h3 align="center">🏛️ Design Management Library</h3>
 
-### 📅 Monthly Activity
-
-If you maintain a custom activity chart in your repository, keep it here:
+<a href="https://github.com/Arbaz-hai/design_management_library">
+<img src="./assets/dml.svg" width="100%" alt="Design Management Library project illustration"/>
+</a>
 
 <p align="center">
-  <img src="./monthly-activity.png" width="100%" alt="Arbaz's monthly GitHub activity chart"/>
+<img src="https://img.shields.io/badge/CLIP-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/BLIP-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
 </p>
 
----
-
-## ✨ Beyond the Code
-
-I enjoy solving challenging ML problems, building research-driven applications, exploring emerging AI technologies, and helping developer communities grow.
-
-**My goal:** Turn innovative ideas into practical, impactful AI solutions.
-
----
+A multimodal architectural asset retrieval system combining semantic search, image embeddings and keyword-based retrieval.
 
 <p align="center">
-  <b>💙 Enjoy my work? Explore my repositories and consider giving them a ⭐</b>
+<a href="https://github.com/Arbaz-hai/design_management_library">
+<img src="https://img.shields.io/badge/Explore_Project-0D1117?style=for-the-badge&logo=github"/>
+</a>
 </p>
 
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ ClaimSaathi</h3>
+
+<a href="https://github.com/Arbaz-hai/ClaimSaathi">
+<img src="./assets/claimsaathi.svg" width="100%" alt="ClaimSaathi project illustration"/>
+</a>
+
 <p align="center">
-  <i>Build · Learn · Research · Share</i>
+<img src="https://img.shields.io/badge/InsurTech-059669?style=flat-square"/>
+<img src="https://img.shields.io/badge/Applied_AI-2563EB?style=flat-square"/>
 </p>
+
+An AI-powered insurance assistance product focused on simplifying the insurance claim journey.
+
+<p align="center">
+<a href="https://github.com/Arbaz-hai/ClaimSaathi">
+<img src="https://img.shields.io/badge/Explore_Project-0D1117?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 Amazon Ergo — Model Exploration</h3>
+
+<a href="https://github.com/Arbaz-hai/Amazon-ergo">
+<img src="./assets/ergo.svg" width="100%" alt="Amazon Ergo research illustration"/>
+</a>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Model_Research-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Benchmarking-0891B2?style=flat-square"/>
+</p>
+
+Exploration of Amazon's Ergo model, its capabilities, technical limitations and benchmarking considerations.
+
+<p align="center">
+<a href="https://github.com/Arbaz-hai/Amazon-ergo">
+<img src="https://img.shields.io/badge/Explore_Research-0D1117?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Arbaz-hai?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-4338CA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<!-- ================= RESEARCH ================= -->
+
+## 🔬 Research & Publications
+
+### 01 — Computer Vision & Autonomous Navigation
+
+**Accuracy–Energy Trade-off Analysis of Lightweight Semantic Segmentation Models for Desert Off-Road Navigation**
+
+Research areas:
+- Lightweight segmentation architectures
+- Inference latency and computational complexity
+- Accuracy versus energy consumption
+- Autonomous off-road navigation
+
+### 02 — LLM Security & Trustworthy AI
+
+**Comparative Analysis of Transformer Models for Prompt Injection Detection in Autonomous Large Language Model Agents**
+
+Research areas:
+- Prompt injection detection
+- Transformer architectures
+- Autonomous AI agent security
+- Comparative model evaluation
+
+<a href="https://github.com/Arbaz-hai/transformer-prompt-injection-detection-dataset-">
+<img src="https://img.shields.io/badge/Research_Dataset-7C3AED?style=for-the-badge&logo=github"/>
+</a>
+
+<!-- ================= EXPERIENCE ================= -->
+
+## 💼 Experience & Leadership
+
+| Role | Organization |
+|:---|:---|
+| AI/ML Graduate Trainee Intern | VALAY |
+| Founder | Dev Hive Community |
+| Innovation Ambassador | MoE Innovation Cell |
+| Hackathon Mentor | National-level Hackathons |
+| Research Author | Computer Vision & LLM Security |
+
+## 🏆 Achievements
+
+- 🥇 Winner — IIT Delhi Hackathon 2025
+- 👨‍🏫 Mentored 50+ teams during the IIIT Delhi hackathon
+- 🎯 Mentored teams that secured first, second and third prizes
+- 🌍 Built a developer community of 2,000+ members across 5+ countries
+- 🎤 Three-time speaker
+- 🏁 Finalist in 10 hackathons
+- 💻 Solved 600+ DSA problems
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📊 GitHub Intelligence Dashboard
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arbaz-hai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arbaz-hai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=Arbaz-hai&theme=tokyonight&hide_border=true&background=0D1117"/>
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arbaz-hai&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
+
+</div>
+
+<!-- ================= 3D CONTRIBUTIONS ================= -->
+
+## 🧊 3D Contribution Universe
+
+<div align="center">
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph"/>
+
+</div>
+
+<!-- ================= SNAKE ANIMATION ================= -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+<!-- ================= TROPHIES ================= -->
+
+## 🏅 GitHub Trophy Cabinet
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Arbaz-hai&theme=radical&no-frame=true&no-bg=true&column=6&margin-w=10"/>
+
+</div>
+
+<!-- ================= CURRENT FOCUS ================= -->
+
+## 🎯 Current Focus
+
+```yaml
+research:
+  - Multimodal AI
+  - Computer Vision
+  - LLM Security
+  - Efficient Deep Learning
+
+engineering:
+  - Retrieval Augmented Generation
+  - AI Product Development
+  - Backend Systems
+  - Vector Databases
+
+community:
+  - Hackathon Mentoring
+  - Open Source
+  - Developer Education
+```
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Build.+Learn.+Research.+Innovate.;Making+AI+Useful+Beyond+the+Notebook." />
+
+### ⭐ Explore my work and let's build something impactful.
+
+<a href="mailto:arbazsince2004@gmail.com">
+<img src="https://img.shields.io/badge/LET'S_COLLABORATE-4338CA?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4338CA,100:020617&height=130&section=footer"/>
+
+</div>
