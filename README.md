@@ -8,41 +8,53 @@
 
 <br/>
 
-<img src="./assets/cinematic-impact.svg" width="100%" alt="100+ students mentored, 700+ LeetCode problems, 2,000+ Dev Hive members, 50+ hackathon teams"/>
+<img src="./assets/cinematic-impact.svg" width="100%" alt="100+ people mentored, 700+ LeetCode problems, 2,000+ Dev Hive members, 50+ hackathon teams"/>
 
 </div>
 
 <img src="./assets/cinematic-products.svg" width="100%" alt="Selected work"/>
 
-### 01 — [Argus AI](https://github.com/Arbaz-hai/Argus)
+<table width="100%">
+<tr>
+<td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/Argus"><img src="./assets/argus.webp" width="100%" alt="Argus AI project image"/></a></td>
+<td width="54%" valign="top">
+<h2>01 · <a href="https://github.com/Arbaz-hai/Argus">Argus AI</a></h2>
+<p><strong>Financial intelligence</strong></p>
+<p>Reconstruct financial timelines from filings and public reporting; connect competing explanations to evidence.</p>
+<p><strong>Features</strong><br/>Evidence-linked explanations · Financial timeline reconstruction · Multi-step investigation</p>
+<p><strong>Tech stack</strong><br/>LangGraph · FastAPI · pandas</p>
+<a href="https://github.com/Arbaz-hai/Argus">Explore repository →</a>
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/Arbaz-hai/Argus"><img src="./assets/argus.webp" width="100%" alt="Argus project wordmark"/></a>
+<table width="100%">
+<tr>
+<td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/design_management_library"><img src="./assets/dml.webp" width="100%" alt="Design Management Library project image"/></a></td>
+<td width="54%" valign="top">
+<h2>02 · <a href="https://github.com/Arbaz-hai/design_management_library">Design Management Library</a></h2>
+<p><strong>Multimodal visual search</strong></p>
+<p>Discover matching interiors across 15,000+ design assets using natural-language or spoken queries.</p>
+<p><strong>Features</strong><br/>Caption search · Visual similarity · Voice queries</p>
+<p><strong>Tech stack</strong><br/>CLIP · Whisper · SQLite FTS5</p>
+<a href="https://github.com/Arbaz-hai/design_management_library">Explore repository →</a>
+</td>
+</tr>
+</table>
 
-**Financial intelligence · Evidence-driven agentic AI**
-
-When did a company's first warning signs appear? Argus reconstructs timelines from financial filings and public reporting, linking competing explanations to supporting evidence.
-
-`LangGraph` · `FastAPI` · `pandas` | [Explore repository →](https://github.com/Arbaz-hai/Argus)
-
-### 02 — [Design Management Library](https://github.com/Arbaz-hai/design_management_library)
-
-<a href="https://github.com/Arbaz-hai/design_management_library"><img src="./assets/dml.webp" width="100%" alt="DML architectural image search and gallery"/></a>
-
-**Multimodal visual search · 15,000+ design assets**
-
-Find matching interiors with natural-language or spoken queries. DML combines caption search and visual similarity for architectural asset discovery.
-
-`CLIP` · `Whisper` · `SQLite FTS5` | [Explore repository →](https://github.com/Arbaz-hai/design_management_library)
-
-### 03 — [ClaimSaathi](https://github.com/Arbaz-hai/ClaimSaathi)
-
-<a href="https://github.com/Arbaz-hai/ClaimSaathi"><img src="./assets/claimsaathi.webp" width="100%" alt="ClaimSaathi document checks and human review workflow"/></a>
-
-**Bilingual insurance assistance · Human-in-the-loop AI**
-
-An English and Hindi prototype that identifies claim blockers, links the relevant document, identifies who needs to act, and lets a reviewer approve the draft before simulated submission.
-
-`TypeScript` · `Next.js` · `Prisma` | [Explore repository →](https://github.com/Arbaz-hai/ClaimSaathi)
+<table width="100%">
+<tr>
+<td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/ClaimSaathi"><img src="./assets/claimsaathi-paytm.svg" width="100%" alt="Paytm-user ClaimSaathi illustrated mobile interface"/></a><br/><sub>Paytm-user UI concept · not an official Paytm product</sub></td>
+<td width="54%" valign="top">
+<h2>03 · <a href="https://github.com/Arbaz-hai/ClaimSaathi">ClaimSaathi</a></h2>
+<p><strong>Bilingual insurance assistance for Paytm users</strong></p>
+<p>A prototype designed for Paytm users to help families navigate health-insurance claim blockers with evidence and human review before simulated submission.</p>
+<p><strong>Features</strong><br/>English/Hindi assistance · Document checks · Next-action guidance · Reviewer approval · Simulated submission</p>
+<p><strong>Tech stack</strong><br/>TypeScript · Next.js · Prisma</p>
+<a href="https://github.com/Arbaz-hai/ClaimSaathi">Explore repository →</a>
+</td>
+</tr>
+</table>
 
 <details>
 <summary>More experiments</summary>
@@ -68,6 +80,7 @@ An English and Hindi prototype that identifies claim blockers, links the relevan
 <img src="./assets/cinematic-research.svg" width="100%" alt="Research and leadership"/>
 
 - **VALAY** — AI/ML Graduate Trainee Intern; Computer Science & Engineering at GGSIPU.
+- **Mentorship** — 100+ people mentored.
 - **IIIT Delhi** — mentored 50+ hackathon teams, including first-, second- and third-place teams.
 - **Dev Hive** — founder, 2,000+ members across 5+ countries.
 - **IIT Delhi Hackathon** — winner, 2025; Innovation Ambassador, Ministry of Education's Innovation Cell.
@@ -93,6 +106,10 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 <img src="https://github-readme-stats.vercel.app/api?username=Arbaz-hai&show_icons=true&hide_border=true&bg_color=0D1420&title_color=83DDE8&text_color=D9E5EF&icon_color=B8A6FF" width="49%" alt="GitHub stats"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arbaz-hai&layout=compact&hide_border=true&bg_color=0D1420&title_color=83DDE8&text_color=D9E5EF" width="49%" alt="Top languages"/>
 
+<img src="https://streak-stats.demolab.com/?user=Arbaz-hai&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="Contribution streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arbaz-hai&amp;bg_color=0D1420&amp;color=83DDE8&amp;line=B8A6FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" width="100%" alt="Contribution activity graph"/>
+
 ### 3D contribution landscape
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart"/>
@@ -101,6 +118,8 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake-dark.svg"/>
 <img src="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
 </picture>
+
+<img src="./assets/cinematic-footer.svg" width="100%" alt="Build with purpose, research with curiosity"/>
 
 **Build with purpose. Research with curiosity. Share what you learn.**
 
