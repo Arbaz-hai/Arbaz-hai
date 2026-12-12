@@ -44,14 +44,23 @@
 
 <table width="100%">
 <tr>
-<td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/ClaimSaathi"><img src="./assets/claimsaathi-paytm.svg" width="100%" alt="Paytm-user ClaimSaathi illustrated mobile interface"/></a><br/><sub>Paytm-user UI concept · not an official Paytm product</sub></td>
+<td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/ClaimSaathi"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/home.png" width="100%" alt="ClaimIT home screen with Hindi and English voice and text options"/></a></td>
 <td width="54%" valign="top">
 <h2>03 · <a href="https://github.com/Arbaz-hai/ClaimSaathi">ClaimSaathi</a></h2>
-<p><strong>Bilingual insurance assistance for Paytm users</strong></p>
-<p>A prototype designed for Paytm users to help families navigate health-insurance claim blockers with evidence and human review before simulated submission.</p>
-<p><strong>Features</strong><br/>English/Hindi assistance · Document checks · Next-action guidance · Reviewer approval · Simulated submission</p>
-<p><strong>Tech stack</strong><br/>TypeScript · Next.js · Prisma</p>
-<a href="https://github.com/Arbaz-hai/ClaimSaathi">Explore repository →</a>
+<p><strong>ClaimIT · Voice assistance for health insurance claims</strong></p>
+<p>Ask why a claim is pending in English or Hindi. ClaimIT identifies the missing record, asks permission to share it and tracks the case through hospital and payout review.</p>
+<p><strong>Features</strong><br/>Voice and text intake · Live reviewer inboxes · Correction requests · PDF summaries</p>
+<p><strong>Tech stack</strong><br/>Python · FastAPI · LangGraph · Whisper · SQLite</p>
+<a href="https://github.com/Arbaz-hai/ClaimSaathi">Repository</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Results →</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/images/patient-desk.png"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/patient-desk.png" width="32%" alt="Patient desk asking for the missing identity record"/></a>
+<a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/images/hospital-inbox.png"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/hospital-inbox.png" width="32%" alt="Hospital inbox with a shared packet awaiting approval"/></a>
+<a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/images/payout-review.png"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/payout-review.png" width="32%" alt="Payout reviewer checking the hospital approval"/></a>
+<br/><sub>Patient desk · Hospital inbox · Payout review</sub><br/>
+<sub>Independent demo with fictional records and simulated payouts. No Paytm affiliation.</sub>
 </td>
 </tr>
 </table>
