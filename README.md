@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/cinematic-hero.svg" width="100%" alt="Arbaz Sheikh — AI engineer, researcher and mentor"/>
+<img src="./assets/cinematic-hero.svg" width="100%" alt="Arbaz — AI engineer, researcher and mentor"/>
 
 <a href="mailto:arbazsince2004@gmail.com"><img src="./assets/email.svg" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/arbaz-sheikh-712408339"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
