@@ -1,14 +1,21 @@
-# Hi, I’m Arbaz
+<h1 align="center"><img src="./assets/profile-banner.svg" width="100%" alt="Arbaz · AI/ML engineer, researcher and mentor · Open to AI/ML engineering roles"></h1>
 
-**I’m looking for an AI/ML engineering role.** I build tools that help people search visual collections, investigate company filings, and make sense of insurance documents. My research focuses on computer vision and language model security.
+<p align="center">I build visual search tools and AI assistants that show the evidence behind an answer.</p>
+<p align="center">
+  <a href="mailto:arbazsince2004@gmail.com"><img src="./assets/email.svg" alt="Email Arbaz"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/arbaz-sheikh-712408339"><img src="./assets/linkedin.svg" alt="Connect on LinkedIn"></a>
+</p>
 
-[Email me](mailto:arbazsince2004@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/arbaz-sheikh-712408339)
+<table align="center">
+<tr>
+<td align="center"><h2>100+</h2>Students I mentor</td>
+<td align="center"><h2>700+</h2>LeetCode problems solved</td>
+<td align="center"><h2>2,000+</h2>Members in Dev Hive, the community I founded</td>
+</tr>
+</table>
 
-| Mentorship | Problem solving | Community |
-| :--- | :--- | :--- |
-| I mentor **100+ students** | **700+** problems solved on LeetCode | Founded **Dev Hive**, a community of **2,000+** developers |
-
-## Selected projects
+## 🔭 Featured projects
 
 <table>
 <tr>
@@ -31,8 +38,22 @@
 </tr>
 </table>
 
-## Experience and research
+## 🧰 My toolkit
 
-I studied Computer Science and Engineering at GGSIPU and worked as an AI/ML Graduate Trainee Intern at VALAY. My two research papers explore the accuracy and energy use of lightweight vision models for off-road navigation, and how well transformers detect prompt injection in AI agents.
+<img src="./assets/toolkit.svg" width="400" alt="Python, PyTorch, TensorFlow, OpenCV, scikit-learn, FastAPI, Docker and Git">
 
-I won the IIT Delhi Hackathon in 2025. As a mentor at IIIT Delhi’s hackathon, I worked with more than 50 teams, including teams that earned first, second, and third place.
+I work in Python across model training and evaluation. I use PyTorch and OpenCV for vision experiments, FastAPI to serve models, and Docker to package them.
+
+## 🎓 Experience & community
+
+- **AI/ML Graduate Trainee Intern** at VALAY. I studied Computer Science and Engineering at GGSIPU.
+- **Hackathon mentor** at IIIT Delhi. I mentored 50+ teams, including the first-, second-, and third-place teams.
+- **IIT Delhi Hackathon winner** in 2025 and **Innovation Ambassador** with the Ministry of Education’s Innovation Cell.
+
+<details>
+<summary><strong>📚 My two research papers</strong></summary>
+
+- **Computer vision for off-road navigation.** I studied how lightweight segmentation models trade off accuracy and energy use on desert terrain.
+- **Language model security.** I compared transformer models on their ability to detect prompt injection in autonomous AI agents.
+
+</details>
