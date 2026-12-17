@@ -56,10 +56,6 @@
 </tr>
 <tr>
 <td colspan="2" align="center">
-<a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/images/patient-desk.png"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/patient-desk.png" width="32%" alt="Patient desk asking for the missing identity record"/></a>
-<a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/images/hospital-inbox.png"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/hospital-inbox.png" width="32%" alt="Hospital inbox with a shared packet awaiting approval"/></a>
-<a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/images/payout-review.png"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/payout-review.png" width="32%" alt="Payout reviewer checking the hospital approval"/></a>
-<br/><sub>Patient desk · Hospital inbox · Payout review</sub><br/>
 <sub>Independent demo with fictional records and simulated payouts. No Paytm affiliation.</sub>
 </td>
 </tr>
@@ -117,7 +113,7 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 <img src="https://streak-stats.demolab.com/?user=Arbaz-hai&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arbaz-hai&amp;bg_color=0D1420&amp;color=83DDE8&amp;line=B8A6FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" width="100%" alt="Contribution activity graph"/>
+[View my contribution history](https://github.com/Arbaz-hai#year-list-container)
 
 ### 3D contribution landscape
 
