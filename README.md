@@ -51,12 +51,12 @@
 <p>Ask why a claim is pending in English or Hindi. ClaimIT identifies the missing record, asks permission to share it and tracks the case through hospital and payout review.</p>
 <p><strong>Features</strong><br/>Voice and text intake · Live reviewer inboxes · Correction requests · PDF summaries</p>
 <p><strong>Tech stack</strong><br/>Python · FastAPI · LangGraph · Whisper · SQLite</p>
-<a href="https://github.com/Arbaz-hai/ClaimSaathi">Repository</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Results →</a>
+<a href="https://claimsaathi-arbaz.onrender.com">Open ClaimSaathi</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi">Repository</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Results →</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<sub>Independent demo with fictional records and simulated payouts. No Paytm affiliation.</sub>
+<sub>Independent project with fictional claim records. No money is transferred. No Paytm affiliation.</sub>
 </td>
 </tr>
 </table>
