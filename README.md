@@ -23,7 +23,7 @@
 <p>Reconstruct financial timelines from filings and public reporting; connect competing explanations to evidence.</p>
 <p><strong>Features</strong><br/>Evidence-linked explanations · Financial timeline reconstruction · Multi-step investigation</p>
 <p><strong>Tech stack</strong><br/>LangGraph · FastAPI · pandas</p>
-<a href="https://github.com/Arbaz-hai/Argus">Explore repository →</a>
+<a href="https://argus-ai-arbaz.onrender.com">Open Argus AI</a> · <a href="https://github.com/Arbaz-hai/Argus">Explore repository →</a>
 </td>
 </tr>
 </table>
@@ -34,10 +34,10 @@
 <td width="54%" valign="top">
 <h2>02 · <a href="https://github.com/Arbaz-hai/design_management_library">Design Management Library</a></h2>
 <p><strong>Multimodal visual search</strong></p>
-<p>Discover matching interiors across 15,000+ design assets using natural-language or spoken queries.</p>
+<p>Browse four original floor plans in the public catalogue. The local research library supports text and voice search across 15,000+ design assets.</p>
 <p><strong>Features</strong><br/>Caption search · Visual similarity · Voice queries</p>
 <p><strong>Tech stack</strong><br/>CLIP · Whisper · SQLite FTS5</p>
-<a href="https://github.com/Arbaz-hai/design_management_library">Explore repository →</a>
+<a href="https://design-library-arbaz.onrender.com">Browse public floor plans</a> · <a href="https://github.com/Arbaz-hai/design_management_library">Explore repository →</a>
 </td>
 </tr>
 </table>
