@@ -103,6 +103,15 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 </details>
 
+## Open-source community badges
+
+<div align="center">
+<a href="https://www.holopin.io/userbadge/cmy0dpibk0002jp08qkyu92i6"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbG80MmhnanIxOTg2ODBmbWs1ZGd6Y3dyOSIsImVkaXRzIjp7InJvdGF0ZSI6bnVsbH19" width="125" alt="Dapr Community Supporter"/></a>
+
+[Dapr Community Supporter](https://www.holopin.io/userbadge/cmy0dpibk0002jp08qkyu92i6) · [Badge collection](https://www.holopin.io/@arbazhai)
+
+</div>
+
 <img src="./assets/cinematic-activity.svg" width="100%" alt="Developer activity"/>
 
 <div align="center">
