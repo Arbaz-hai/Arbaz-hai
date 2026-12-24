@@ -107,32 +107,33 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 <div align="center">
 
-<sub>Earned Kaggle badges · display labels</sub>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Dataset%20Creator.svg" width="85" height="85" alt="Dataset Creator badge" title="Dataset Creator"/><br/><sub><strong>Dataset Creator</strong></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Code%20Uploader.svg" width="85" height="85" alt="Code Uploader badge" title="Code Uploader"/><br/><sub><strong>Code Uploader</strong></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Community%20Competitor.svg" width="85" height="85" alt="Community Competitor badge" title="Community Competitor"/><br/><sub><strong>Community Competitor</strong></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Python%20Coder.svg" width="85" height="85" alt="Python Coder badge" title="Python Coder"/><br/><sub><strong>Python Coder</strong></sub></td>
+</tr>
+</table>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/R%20Coder.svg" width="85" height="85" alt="R Coder badge" title="R Coder"/><br/><sub><strong>R Coder</strong></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Github%20Coder.svg" width="85" height="85" alt="GitHub Coder badge" title="GitHub Coder"/><br/><sub><strong>GitHub Coder</strong></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Code%20Forker.svg" width="85" height="85" alt="Code Forker badge" title="Code Forker"/><br/><sub><strong>Code Forker</strong></sub></td>
+<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/7%20Day%20Login%20Streak.svg" width="85" height="85" alt="7 Day Login Streak badge" title="7 Day Login Streak"/><br/><sub><strong>7 Day Login Streak</strong></sub></td>
+</tr>
+</table>
+<table width="75%" align="center">
+<tr>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Bookmarker.svg" width="85" height="85" alt="Bookmarker badge" title="Bookmarker"/><br/><sub><strong>Bookmarker</strong></sub></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Collector.svg" width="85" height="85" alt="Collector badge" title="Collector"/><br/><sub><strong>Collector</strong></sub></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Vampire.svg" width="85" height="85" alt="Vampire badge" title="Vampire"/><br/><sub><strong>Vampire</strong></sub></td>
+</tr>
+</table>
 
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Dataset%20Creator&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Dataset Creator"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Code%20Uploader&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Code Uploader"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Community%20Competitor&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Community Competitor"/>
-<br/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Python%20Coder&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Python Coder"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=R%20Coder&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: R Coder"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=GitHub%20Coder&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: GitHub Coder"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Code%20Forker&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Code Forker"/>
+<sub>11 earned Kaggle badges · <a href="https://www.kaggle.com/progression/badges">Kaggle badge system</a> · <a href="https://github.com/Amey-Thakur/KAGGLE-COMPETITIONS/tree/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges">Icon source</a></sub>
 
 </div>
-
-<details>
-<summary>Additional Kaggle community badges</summary>
-
-<div align="center">
-
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=7%20Day%20Login%20Streak&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: 7 Day Login Streak"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Bookmarker&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Bookmarker"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Collector&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Collector"/>
-<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Vampire&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Vampire"/>
-
-</div>
-
-</details>
 
 <img src="./assets/cinematic-activity.svg" width="100%" alt="Developer activity"/>
 
