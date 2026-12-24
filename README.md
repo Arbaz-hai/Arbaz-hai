@@ -152,7 +152,7 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 <img src="https://streak-stats.demolab.com/?user=Arbaz-hai&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="Contribution streak"/>
 
-[View my contribution history](https://github.com/Arbaz-hai#year-list-container)
+[View my contribution history](https://github.com/Arbaz-hai#year-list-container) · [Public PR report tool](./tools/github-contribution-report)
 
 ### 3D contribution landscape
 
