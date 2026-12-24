@@ -97,9 +97,16 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 ## Open-source community badges
 
 <div align="center">
-<a href="https://www.holopin.io/userbadge/cmy0dpibk0002jp08qkyu92i6"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbG80MmhnanIxOTg2ODBmbWs1ZGd6Y3dyOSIsImVkaXRzIjp7InJvdGF0ZSI6bnVsbH19" width="125" alt="Dapr Community Supporter"/></a>
 
-[Dapr Community Supporter](https://www.holopin.io/userbadge/cmy0dpibk0002jp08qkyu92i6) · [Badge collection](https://www.holopin.io/@arbazhai)
+<table width="100%">
+<tr>
+<td width="33%" align="center"><a href="https://www.holopin.io/userbadge/cmy0dpibk0002jp08qkyu92i6"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbG80MmhnanIxOTg2ODBmbWs1ZGd6Y3dyOSIsImVkaXRzIjp7InJvdGF0ZSI6bnVsbH19" width="110" alt="Dapr Community Supporter"/></a><br/><strong>Dapr Community Supporter</strong><br/><sub>Verified Holopin badge</sub></td>
+<td width="33%" align="center"><a href="https://github.com/Arbaz-hai?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="110" alt="Pull Shark"/></a><br/><strong>Pull Shark</strong><br/><sub>GitHub achievement</sub></td>
+<td width="33%" align="center"><a href="https://github.com/Arbaz-hai?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="110" alt="YOLO"/></a><br/><strong>YOLO</strong><br/><sub>GitHub achievement</sub></td>
+</tr>
+</table>
+
+[Holopin badge collection](https://www.holopin.io/@arbazhai) · [GitHub achievements](https://github.com/Arbaz-hai?tab=achievements)
 
 </div>
 
