@@ -103,6 +103,37 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 </div>
 
+## Kaggle achievements
+
+<div align="center">
+
+<sub>Earned Kaggle badges · display labels</sub>
+
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Dataset%20Creator&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Dataset Creator"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Code%20Uploader&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Code Uploader"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Community%20Competitor&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Community Competitor"/>
+<br/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Python%20Coder&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Python Coder"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=R%20Coder&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: R Coder"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=GitHub%20Coder&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: GitHub Coder"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Code%20Forker&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Code Forker"/>
+
+</div>
+
+<details>
+<summary>Additional Kaggle community badges</summary>
+
+<div align="center">
+
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=7%20Day%20Login%20Streak&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: 7 Day Login Streak"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Bookmarker&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Bookmarker"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Collector&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Collector"/>
+<img src="https://img.shields.io/static/v1?label=Kaggle&amp;message=Vampire&amp;color=176A8C&amp;labelColor=142131&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=20BEFF" alt="Kaggle: Vampire"/>
+
+</div>
+
+</details>
+
 <img src="./assets/cinematic-activity.svg" width="100%" alt="Developer activity"/>
 
 <div align="center">
