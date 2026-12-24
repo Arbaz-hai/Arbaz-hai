@@ -69,18 +69,9 @@
 
 </details>
 
-<img src="./assets/cinematic-toolkit.svg" width="100%" alt="Engineering stack"/>
-
 <div align="center">
-<img src="./assets/toolkit.svg" width="480" alt="Python, PyTorch, TensorFlow, OpenCV, scikit-learn, FastAPI, Docker and Git"/>
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,ts,pytorch,tensorflow,opencv,sklearn,fastapi,nextjs,prisma,sqlite,docker,git,linux,githubactions&theme=dark&perline=8" alt="Engineering tools"/>
+<img src="./assets/engineering-stack-3d.svg" width="100%" alt="Engineering stack: Python, C++, Java, TypeScript, Git, Linux, PyTorch, TensorFlow, OpenCV, scikit-learn, LangGraph, Whisper, CLIP, BM25, Qdrant, SQLite / FTS5, FastAPI, Next.js, Prisma, Docker, GitHub Actions."/>
 </div>
-
-| Intelligence | Retrieval | Engineering |
-| --- | --- | --- |
-| Computer vision, transformers | CLIP, Whisper, BM25 | FastAPI, Docker, Git |
-| LangGraph, LLM evaluation | Qdrant, SQLite FTS5 | Next.js, Prisma |
 
 <img src="./assets/cinematic-research.svg" width="100%" alt="Research and leadership"/>
 
