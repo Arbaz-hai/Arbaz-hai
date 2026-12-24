@@ -70,7 +70,7 @@
 </details>
 
 <div align="center">
-<img src="./assets/engineering-stack-3d.svg" width="100%" alt="Engineering stack: Python, C++, Java, TypeScript, Git, Linux, PyTorch, TensorFlow, OpenCV, scikit-learn, LangGraph, Whisper, CLIP, BM25, Qdrant, SQLite / FTS5, FastAPI, Next.js, Prisma, Docker, GitHub Actions."/>
+<img src="./assets/engineering-stack-3d.svg" width="100%" alt="Agentic AI stack: AGENT ORCHESTRATION: LangGraph, LangChain, MCP, Python, FastAPI, Pydantic; MODEL &amp; INFERENCE APIs: OpenAI API, Gemini API, Qwen, Cerebras, Ollama, Sarvam AI; RAG &amp; MULTIMODAL: Qdrant, FAISS, BM25, CLIP, Whisper, Exa; STATE, EVAL &amp; DEPLOY: SQLite / FTS5, PostgreSQL, Redis, Docker, Next.js, pytest."/>
 </div>
 
 <img src="./assets/cinematic-research.svg" width="100%" alt="Research and leadership"/>
