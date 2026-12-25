@@ -117,29 +117,35 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 <table width="100%" align="center">
 <tr>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Dataset%20Creator.svg" width="85" height="85" alt="Dataset Creator badge" title="Dataset Creator"/><br/><sub><strong>Dataset Creator</strong></sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Code%20Uploader.svg" width="85" height="85" alt="Code Uploader badge" title="Code Uploader"/><br/><sub><strong>Code Uploader</strong></sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Community%20Competitor.svg" width="85" height="85" alt="Community Competitor badge" title="Community Competitor"/><br/><sub><strong>Community Competitor</strong></sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Python%20Coder.svg" width="85" height="85" alt="Python Coder badge" title="Python Coder"/><br/><sub><strong>Python Coder</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F28e0e70842ce6972f4d68f5b6ecd549a%2FBadge-12.svg?generation=1727462988946700&amp;alt=media" width="85" height="85" alt="Dataset Creator badge" title="Dataset Creator, earned 2025-12-10"/><br/><sub><strong>Dataset Creator</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F1e4546d427340e1495b9ee02261e2dc6%2FBadge-34.svg?generation=1727468126171650&amp;alt=media" width="85" height="85" alt="Code Uploader badge" title="Code Uploader, earned 2026-05-01"/><br/><sub><strong>Code Uploader</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F06808571894d065a64243d6ba468be2b%2FBadge-4.svg?generation=1727462524641424&amp;alt=media" width="85" height="85" alt="Community Competitor badge" title="Community Competitor, earned 2026-04-19"/><br/><sub><strong>Community Competitor</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F09e1f99bdf3222934ad7769409ec3f6d%2FBadge-26.svg?generation=1727468059623106&amp;alt=media" width="85" height="85" alt="Python Coder badge" title="Python Coder, earned 2025-12-10"/><br/><sub><strong>Python Coder</strong></sub></td>
 </tr>
 </table>
 <table width="100%" align="center">
 <tr>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/R%20Coder.svg" width="85" height="85" alt="R Coder badge" title="R Coder"/><br/><sub><strong>R Coder</strong></sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Github%20Coder.svg" width="85" height="85" alt="GitHub Coder badge" title="GitHub Coder"/><br/><sub><strong>GitHub Coder</strong></sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Code%20Forker.svg" width="85" height="85" alt="Code Forker badge" title="Code Forker"/><br/><sub><strong>Code Forker</strong></sub></td>
-<td align="center" width="25%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/7%20Day%20Login%20Streak.svg" width="85" height="85" alt="7 Day Login Streak badge" title="7 Day Login Streak"/><br/><sub><strong>7 Day Login Streak</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fc3120a3eaa99efb354dd8f13fa488ab3%2FBadge-27.svg?generation=1727468079059480&amp;alt=media" width="85" height="85" alt="R Coder badge" title="R Coder, earned 2026-04-15"/><br/><sub><strong>R Coder</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Ff219fc42b716ca24a2476517fe951295%2FBadge-32.svg?generation=1727468159669543&amp;alt=media" width="85" height="85" alt="GitHub Coder badge" title="GitHub Coder, earned 2025-12-10"/><br/><sub><strong>GitHub Coder</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F7567026dd0c594f1193b49a98a976056%2FBadge-35.svg?generation=1727468213893504&amp;alt=media" width="85" height="85" alt="Code Forker badge" title="Code Forker, earned 2026-03-12"/><br/><sub><strong>Code Forker</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F6e139e7278fc9c33210e39baf918967f%2FBadge-53.svg?generation=1727468684057299&amp;alt=media" width="85" height="85" alt="7 Day Login Streak badge" title="7 Day Login Streak, earned 2026-03-06"/><br/><sub><strong>7 Day Login Streak</strong></sub></td>
 </tr>
 </table>
 <table width="75%" align="center">
 <tr>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Bookmarker.svg" width="85" height="85" alt="Bookmarker badge" title="Bookmarker"/><br/><sub><strong>Bookmarker</strong></sub></td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Collector.svg" width="85" height="85" alt="Collector badge" title="Collector"/><br/><sub><strong>Collector</strong></sub></td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Amey-Thakur/KAGGLE-COMPETITIONS/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges/Vampire.svg" width="85" height="85" alt="Vampire badge" title="Vampire"/><br/><sub><strong>Vampire</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fe06d05ebef3630403946b71cbdc11665%2FBadge-42.svg?generation=1727468309615075&amp;alt=media" width="85" height="85" alt="Bookmarker badge" title="Bookmarker, earned 2026-02-28"/><br/><sub><strong>Bookmarker</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fbd815f5d633db594d07a22a6e3f1067e%2FBadge-43.svg?generation=1727468286042063&amp;alt=media" width="85" height="85" alt="Collector badge" title="Collector, earned 2026-01-10"/><br/><sub><strong>Collector</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F059c9b5e8bad980032971b42cb35cb10%2FBadge-44.svg?generation=1727468322667890&amp;alt=media" width="85" height="85" alt="Vampire badge" title="Vampire, earned 2025-12-11"/><br/><sub><strong>Vampire</strong></sub></td>
+</tr>
+</table>
+<table width="50%" align="center">
+<tr>
+<td align="center" width="50%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F163e0f27360ae958da99dde2a68f7e00%2FBadge-46.svg?generation=1727468408101916&amp;alt=media" width="85" height="85" alt="1 Year on Kaggle badge" title="1 Year on Kaggle, earned 2026-09-11"/><br/><sub><strong>1 Year on Kaggle</strong></sub></td>
+<td align="center" width="50%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F10489106%2F8235ef48b7e37d36d6e081d112f303de%2FBadge-62.svg?generation=1758039755687969&amp;alt=media" width="85" height="85" alt="Kaggle Community Member badge" title="Kaggle Community Member, earned 2025-12-23"/><br/><sub><strong>Kaggle Community Member</strong></sub></td>
 </tr>
 </table>
 
-<sub>11 earned Kaggle badges · <a href="https://www.kaggle.com/progression/badges">Kaggle badge system</a> · <a href="https://github.com/Amey-Thakur/KAGGLE-COMPETITIONS/tree/179c1ecf17743728690f5dd57005a63f6f856ef6/Achievements/Badges">Icon source</a></sub>
+<sub>13 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
