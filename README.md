@@ -145,7 +145,14 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 </tr>
 </table>
 
-<sub>13 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table width="50%" align="center">
+<tr>
+<td align="center" width="50%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F453e2017576218001d5bbff451800de8%2FBadge-36.svg?generation=1727468194325199&amp;alt=media" width="85" height="85" alt="Code Tagger badge" title="Code Tagger, earned 2026-12-25"/><br/><sub><strong>Code Tagger</strong></sub></td>
+<td align="center" width="50%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F6e606810b30ccf3326b799d816978216%2FBadge-13.svg?generation=1727463097079415&amp;alt=media" width="85" height="85" alt="Dataset Pipeline Creator badge" title="Dataset Pipeline Creator, earned 2026-12-25"/><br/><sub><strong>Dataset Pipeline Creator</strong></sub></td>
+</tr>
+</table>
+
+<sub>15 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
