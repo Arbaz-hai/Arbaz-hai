@@ -160,7 +160,16 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 </tr>
 </table>
 
-<sub>18 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F9ca07715376e5949f99c842605c3ee60%2FBadge-18.svg?generation=1727467872971674&amp;alt=media" width="85" height="85" alt="Model Creator badge" title="Model Creator, earned 2026-12-25"/><br/><sub><strong>Model Creator</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fd1c7522b88dfca14ce574fb60531ecd3%2FBadge-22.svg?generation=1727468746501076&amp;alt=media" width="85" height="85" alt="Model Pipeline Creator badge" title="Model Pipeline Creator, earned 2026-12-25"/><br/><sub><strong>Model Pipeline Creator</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F2df508502fba7fc8937f3847e46b8ec4%2FBadge-29.svg?generation=1727468233931525&amp;alt=media" width="85" height="85" alt="Notebook Modeler badge" title="Notebook Modeler, earned 2026-12-25"/><br/><sub><strong>Notebook Modeler</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Ff3f3a58a1ab767e19096cacff60b273b%2FBadge-24.svg?generation=1727468031629005&amp;alt=media" width="85" height="85" alt="Model Tagger badge" title="Model Tagger, earned 2026-12-25"/><br/><sub><strong>Model Tagger</strong></sub></td>
+</tr>
+</table>
+
+<sub>22 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
