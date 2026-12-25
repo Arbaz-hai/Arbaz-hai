@@ -164,6 +164,62 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 </div>
 
+## LeetCode achievements
+
+<div align="center">
+
+<p><a href="https://leetcode.com/u/ArbazLeet/"><img src="https://leetcode.com/static/images/badges/knight.png" width="42" height="42" alt="Knight contest history level"/></a><br/><strong>Knight</strong> · Historical contest level</p>
+
+<h3>Milestone badges</h3>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/marketing/lg500.png" width="82" height="82" alt="500 Days Badge" title="Earned 2026-11-11"/><br/><sub><strong>500 Days Badge</strong></sub></td>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/marketing/lg365.png" width="82" height="82" alt="365 Days Badge" title="Earned 2026-06-26"/><br/><sub><strong>365 Days Badge</strong></sub></td>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/others/2026_1080_1080.png" width="82" height="82" alt="Annual Badge 2026" title="Earned 2026-11-02"/><br/><sub><strong>Annual Badge 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/others/200_1080_1080.png" width="82" height="82" alt="200 Days Badge 2026" title="Earned 2026-07-22"/><br/><sub><strong>200 Days Badge 2026</strong></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/others/100_1080_1080.png" width="82" height="82" alt="100 Days Badge 2026" title="Earned 2026-04-11"/><br/><sub><strong>100 Days Badge 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/others/50_1080_1080.png" width="82" height="82" alt="50 Days Badge 2026" title="Earned 2026-02-19"/><br/><sub><strong>50 Days Badge 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/others/lg25100.png" width="82" height="82" alt="100 Days Badge 2025" title="Earned 2025-10-01"/><br/><sub><strong>100 Days Badge 2025</strong></sub></td>
+<td align="center" width="25%"><img src="https://assets.leetcode.com/static_assets/others/lg2550.png" width="82" height="82" alt="50 Days Badge 2025" title="Earned 2025-08-11"/><br/><sub><strong>50 Days Badge 2025</strong></sub></td>
+</tr>
+</table>
+
+<h3>Daily Coding Challenge · 2026</h3>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-11.png" width="82" height="82" alt="Nov 2026" title="Earned 2026-11-30"/><br/><sub><strong>Nov 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-10.png" width="82" height="82" alt="Oct 2026" title="Earned 2026-10-31"/><br/><sub><strong>Oct 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-8.png" width="82" height="82" alt="Aug 2026" title="Earned 2026-08-31"/><br/><sub><strong>Aug 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-7.png" width="82" height="82" alt="Jul 2026" title="Earned 2026-07-31"/><br/><sub><strong>Jul 2026</strong></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-4.png" width="82" height="82" alt="Apr 2026" title="Earned 2026-04-30"/><br/><sub><strong>Apr 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-3.png" width="82" height="82" alt="Mar 2026" title="Earned 2026-03-31"/><br/><sub><strong>Mar 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-2.png" width="82" height="82" alt="Feb 2026" title="Earned 2026-02-28"/><br/><sub><strong>Feb 2026</strong></sub></td>
+<td align="center" width="25%"><img src="https://leetcode.com/static/images/badges/dcc-2026-1.png" width="82" height="82" alt="Jan 2026" title="Earned 2026-01-31"/><br/><sub><strong>Jan 2026</strong></sub></td>
+</tr>
+</table>
+
+<h3>Daily Coding Challenge · 2025</h3>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="33%"><img src="https://leetcode.com/static/images/badges/dcc-2025-12.png" width="82" height="82" alt="Dec 2025" title="Earned 2025-12-31"/><br/><sub><strong>Dec 2025</strong></sub></td>
+<td align="center" width="33%"><img src="https://leetcode.com/static/images/badges/dcc-2025-11.png" width="82" height="82" alt="Nov 2025" title="Earned 2025-11-30"/><br/><sub><strong>Nov 2025</strong></sub></td>
+<td align="center" width="33%"><img src="https://leetcode.com/static/images/badges/dcc-2025-10.png" width="82" height="82" alt="Oct 2025" title="Earned 2025-10-31"/><br/><sub><strong>Oct 2025</strong></sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="https://leetcode.com/static/images/badges/dcc-2025-9.png" width="82" height="82" alt="Sep 2025" title="Earned 2025-09-30"/><br/><sub><strong>Sep 2025</strong></sub></td>
+<td align="center" width="33%"><img src="https://leetcode.com/static/images/badges/dcc-2025-8.png" width="82" height="82" alt="Aug 2025" title="Earned 2025-08-31"/><br/><sub><strong>Aug 2025</strong></sub></td>
+<td align="center" width="33%"><img src="https://leetcode.com/static/images/badges/dcc-2025-7.png" width="82" height="82" alt="Jul 2025" title="Earned 2025-07-31"/><br/><sub><strong>Jul 2025</strong></sub></td>
+</tr>
+</table>
+
+<sub>22 earned LeetCode badges · <a href="https://leetcode.com/u/ArbazLeet/">Official LeetCode profile</a> · Verified December 25, 2026</sub>
+
+</div>
+
 <img src="./assets/cinematic-activity.svg" width="100%" alt="Developer activity"/>
 
 <div align="center">
