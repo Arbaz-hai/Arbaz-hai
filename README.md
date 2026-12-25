@@ -152,7 +152,15 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 </tr>
 </table>
 
-<sub>15 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table width="75%" align="center">
+<tr>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fbbea4ea1fc82b501878a17a12611d63a%2FBadge-30.svg?generation=1727468250800009&amp;alt=media" width="85" height="85" alt="Utility Scripter badge" title="Utility Scripter, earned 2026-12-25"/><br/><sub><strong>Utility Scripter</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F5d31f6794c65cc3ed7e29768cd541a53%2FBadge-17.svg?generation=1727463142252997&amp;alt=media" width="85" height="85" alt="Dataset Tagger badge" title="Dataset Tagger, earned 2026-12-25"/><br/><sub><strong>Dataset Tagger</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F67d3960ab66dd17a3b6b1546ca8c3acb%2FBadge-40.svg?generation=1727468269875327&amp;alt=media" width="85" height="85" alt="Stylish badge" title="Stylish, earned 2026-12-25"/><br/><sub><strong>Stylish</strong></sub></td>
+</tr>
+</table>
+
+<sub>18 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
