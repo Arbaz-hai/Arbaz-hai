@@ -111,6 +111,15 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 </div>
 
+## Open-source contributions
+
+| Project | Proposed fixes and bug reports |
+| --- | --- |
+| GitBuddy | [Share theme preferences across components and follow system changes](https://github.com/Sandipxg/GitBuddy/pull/132) |
+| AstroDex | [Pause altitude decay](https://github.com/Omnikon-Org/Astrodex/pull/2133) · [Name sidebar landmarks](https://github.com/Omnikon-Org/Astrodex/pull/2134) · [Handle incomplete telemetry](https://github.com/Omnikon-Org/Astrodex/pull/2135) |
+| Amplitron | [Warn when microphone capture fails or disconnects](https://github.com/sudip-mondal-2002/Amplitron/pull/523) |
+| videoCall-PeerJs | Reported [permission recovery](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/2), [blank peer IDs](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/3) and [overlapping incoming calls](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/4) |
+
 ## Kaggle achievements
 
 <div align="center">
@@ -169,7 +178,13 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 </tr>
 </table>
 
-<sub>22 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%"><a href="https://www.kaggle.com/certification/badges/arbazdevhive/19"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fd8324513d70986bb68872d2036337930%2FBadge-14.svg?generation=1727463065140121&amp;alt=media" width="85" height="85" alt="Linked Dataset Creator badge" title="Linked Dataset Creator"/></a><br/><sub><strong>Linked Dataset Creator</strong></sub></td>
+</tr>
+</table>
+
+<sub>23 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
