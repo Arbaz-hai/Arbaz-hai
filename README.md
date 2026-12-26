@@ -195,10 +195,21 @@ Which transformer models best detect prompt injection attempts against autonomou
 <table width="100%" align="center">
 <tr>
 <td align="center" width="25%"><a href="https://www.kaggle.com/certification/badges/arbazdevhive/19"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fd8324513d70986bb68872d2036337930%2FBadge-14.svg?generation=1727463065140121&amp;alt=media" width="85" height="85" alt="Linked Dataset Creator badge" title="Linked Dataset Creator"/></a><br/><sub><strong>Linked Dataset Creator</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F4320b13590f043b8c58421eb25f04235%2FBadge-33.svg?generation=1727468143701354&amp;alt=media" width="85" height="85" alt="API Notebook Creator badge" title="API Notebook Creator, earned 2026-12-26"/><br/><sub><strong>API Notebook Creator</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F42167cf9c1c0a74d4e1c7503c010c82d%2FBadge-31.svg?generation=1727468175250681&amp;alt=media" width="85" height="85" alt="Colab Coder badge" title="Colab Coder, earned 2026-12-26"/><br/><sub><strong>Colab Coder</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F4bcf6474cdf3503864419523d22b6019%2FBadge-15.svg?generation=1727463114221819&amp;alt=media" width="85" height="85" alt="API Dataset Creator badge" title="API Dataset Creator, earned 2026-12-26"/><br/><sub><strong>API Dataset Creator</strong></sub></td>
 </tr>
 </table>
 
-<sub>23 Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table width="75%" align="center">
+<tr>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F525c42374b51a206c1974b65915b5fde%2FBadge-20.svg?generation=1727467942922370&amp;alt=media" width="85" height="85" alt="Linked Model Creator badge" title="Linked Model Creator, earned 2026-12-26"/><br/><sub><strong>Linked Model Creator</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fdfbdb8aeff30c471dd7c65e5a6e7d44f%2FBadge-19.svg?generation=1727467957087941&amp;alt=media" width="85" height="85" alt="API Model Creator badge" title="API Model Creator, earned 2026-12-26"/><br/><sub><strong>API Model Creator</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F28600560%2F67c08ccc82a2487e2de66dfb8290a87d%2Fbenchmark-sdk-user.svg?generation=1780095285856089&amp;alt=media" width="85" height="85" alt="Benchmark Task local builder badge" title="Benchmark Task local builder, earned 2026-12-26"/><br/><sub><strong>Benchmark Task local builder</strong></sub></td>
+</tr>
+</table>
+
+<sub>29 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
