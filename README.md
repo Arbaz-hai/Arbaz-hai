@@ -6,9 +6,9 @@
 <a href="https://www.linkedin.com/in/arbaz-sheikh-712408339"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
 <a href="https://github.com/Arbaz-hai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-142131?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
-<p>My projects help people trace financial news back to company filings, find floor plans by voice, and understand why an insurance claim is pending.</p>
+<p><strong>I build AI tools that help researchers check sources and patients track insurance claims.</strong></p>
 
-<img src="./assets/cinematic-impact.svg" width="100%" alt="100+ people mentored, 700+ LeetCode problems, 2,000+ Dev Hive members, 50+ hackathon teams"/>
+<img src="./assets/cinematic-impact.svg" width="100%" alt="100+ people mentored, 700+ LeetCode problems, 2,000+ Dev Hive members, 50+ hackathon teams mentored"/>
 
 </div>
 
@@ -68,8 +68,23 @@
 </details>
 
 <div align="center">
-<img src="./assets/engineering-stack-3d.svg" width="100%" alt="Agentic AI stack: AGENT ORCHESTRATION: LangGraph, LangChain, MCP, Python, FastAPI, Pydantic; MODEL &amp; INFERENCE APIs: OpenAI API, Gemini API, Qwen, Cerebras, Ollama, Sarvam AI; RAG &amp; MULTIMODAL: Qdrant, FAISS, BM25, CLIP, Whisper, Exa; STATE, EVAL &amp; DEPLOY: SQLite / FTS5, PostgreSQL, Redis, Docker, Next.js, pytest."/>
+<img src="./assets/engineering-stack-3d.svg" width="100%" alt="Agentic AI systems. Agent workflows with LangGraph, LangChain, MCP, Python, FastAPI and Pydantic. Models and inference with OpenAI, Gemini, Qwen, Cerebras, Ollama and Sarvam AI. Retrieval with Qdrant, FAISS, BM25, CLIP, Whisper and Exa. State, testing and deployment with SQLite, PostgreSQL, Redis, Docker, Next.js and pytest."/>
 </div>
+
+### How I design agent workflows
+
+**What evidence supports the answer?** In [Argus](https://github.com/Arbaz-hai/Argus), readers can compare explanations for a company event, inspect the sources behind each one, and see where the evidence is incomplete.
+
+**When should the agent stop?** In [ClaimIT](https://github.com/Arbaz-hai/ClaimSaathi), the assistant identifies a missing document. The patient decides whether to share it. Hospital and payout reviewers can request corrections before the claim moves forward.
+
+### Agent tools and protocols to explore
+
+| Design question | Approach |
+| --- | --- |
+| How can an agent use an external tool? | [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/learn/architecture) lets an app discover tools and call them through a common interface. |
+| How can two independent agents coordinate? | [Agent2Agent (A2A)](https://a2a-protocol.org/latest/) lets agents advertise capabilities, exchange tasks, and report progress. |
+| How can an agent reuse a procedure? | [Agent Skills](https://agentskills.io/what-are-skills) package instructions, scripts, and examples that an agent can load when needed. |
+| How can a workflow wait for approval? | [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) pause a run and let it resume from saved state after a person responds. |
 
 <img src="./assets/cinematic-research.svg" width="100%" alt="Research and leadership"/>
 
@@ -247,11 +262,7 @@ Which transformer models best detect prompt injection attempts against autonomou
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arbaz-hai&theme=github_dark" width="100%" alt="Profile activity"/>
-<img src="https://github-readme-stats.vercel.app/api?username=Arbaz-hai&show_icons=true&hide_border=true&bg_color=0D1420&title_color=83DDE8&text_color=D9E5EF&icon_color=B8A6FF" width="49%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arbaz-hai&layout=compact&hide_border=true&bg_color=0D1420&title_color=83DDE8&text_color=D9E5EF" width="49%" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=Arbaz-hai&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="Contribution streak"/>
+<img src="./assets/github-activity.svg" width="100%" alt="Monthly GitHub contributions and the six most-used languages by file size across public, non-fork repositories."/>
 
 [View my contribution history](https://github.com/Arbaz-hai#year-list-container) · [Generate a pull request report](./tools/github-contribution-report)
 
