@@ -6,7 +6,7 @@
 <a href="https://www.linkedin.com/in/arbaz-sheikh-712408339"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
 <a href="https://github.com/Arbaz-hai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-142131?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
-<br/>
+<p>My projects help people trace financial news back to company filings, find floor plans by voice, and understand why an insurance claim is pending.</p>
 
 <img src="./assets/cinematic-impact.svg" width="100%" alt="100+ people mentored, 700+ LeetCode problems, 2,000+ Dev Hive members, 50+ hackathon teams"/>
 
@@ -19,11 +19,10 @@
 <td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/Argus"><img src="./assets/argus.webp" width="100%" alt="Argus AI project image"/></a></td>
 <td width="54%" valign="top">
 <h2>01 · <a href="https://github.com/Arbaz-hai/Argus">Argus AI</a></h2>
-<p><strong>Financial intelligence</strong></p>
-<p>Reconstruct financial timelines from filings and public reporting; connect competing explanations to evidence.</p>
-<p><strong>Features</strong><br/>Evidence-linked explanations · Financial timeline reconstruction · Multi-step investigation</p>
-<p><strong>Tech stack</strong><br/>LangGraph · FastAPI · pandas</p>
-<a href="https://argus-ai-arbaz.onrender.com">Open Argus AI</a> · <a href="https://github.com/Arbaz-hai/Argus">Explore repository →</a>
+<p><strong>Financial research</strong></p>
+<p>Argus builds a timeline from company filings and news reports. Compare competing explanations for an event and check the sources behind each one.</p>
+<p><strong>Built with</strong><br/>LangGraph · FastAPI · pandas</p>
+<a href="https://argus-ai-arbaz.onrender.com">Open Argus AI</a> · <a href="https://github.com/Arbaz-hai/Argus">View code</a>
 </td>
 </tr>
 </table>
@@ -33,11 +32,10 @@
 <td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/design_management_library"><img src="./assets/dml.webp" width="100%" alt="Design Management Library project image"/></a></td>
 <td width="54%" valign="top">
 <h2>02 · <a href="https://github.com/Arbaz-hai/design_management_library">Design Management Library</a></h2>
-<p><strong>Multimodal visual search</strong></p>
-<p>Browse four original floor plans in the public catalogue. The local research library supports text and voice search across 15,000+ design assets.</p>
-<p><strong>Features</strong><br/>Caption search · Visual similarity · Voice queries</p>
-<p><strong>Tech stack</strong><br/>CLIP · Whisper · SQLite FTS5</p>
-<a href="https://design-library-arbaz.onrender.com">Browse public floor plans</a> · <a href="https://github.com/Arbaz-hai/design_management_library">Explore repository →</a>
+<p><strong>Search for floor plans and design assets</strong></p>
+<p>Explore four original floor plans in the public catalogue. The local research version lets you search 15,000+ design assets by caption, spoken query, or visual similarity.</p>
+<p><strong>Built with</strong><br/>CLIP · Whisper · SQLite FTS5</p>
+<a href="https://design-library-arbaz.onrender.com">Browse public floor plans</a> · <a href="https://github.com/Arbaz-hai/design_management_library">View code</a>
 </td>
 </tr>
 </table>
@@ -47,25 +45,25 @@
 <td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/ClaimSaathi"><img src="https://raw.githubusercontent.com/Arbaz-hai/ClaimSaathi/6630b5c445d541a35494f675e5f0f20f154db506/docs/images/home.png" width="100%" alt="ClaimIT home screen with Hindi and English voice and text options"/></a></td>
 <td width="54%" valign="top">
 <h2>03 · <a href="https://github.com/Arbaz-hai/ClaimSaathi">ClaimSaathi</a></h2>
-<p><strong>ClaimIT · Voice assistance for health insurance claims</strong></p>
-<p>Ask why a claim is pending in English or Hindi. ClaimIT identifies the missing record, asks permission to share it and tracks the case through hospital and payout review.</p>
-<p><strong>Features</strong><br/>Voice and text intake · Live reviewer inboxes · Correction requests · PDF summaries</p>
-<p><strong>Tech stack</strong><br/>Python · FastAPI · LangGraph · Whisper · SQLite</p>
-<a href="https://claimsaathi-arbaz.onrender.com">Open ClaimSaathi</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi">Repository</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Results →</a>
+<p><strong>Health insurance claims in English and Hindi</strong></p>
+<p>Speak or type a question about a pending claim. ClaimIT shows which document is missing, asks before sharing it, and tracks the claim through hospital review and payout confirmation.</p>
+<p>Reviewers can request corrections. Patients can download a PDF summary once the review is complete.</p>
+<p><strong>Built with</strong><br/>Python · FastAPI · LangGraph · Whisper · SQLite</p>
+<a href="https://claimsaathi-arbaz.onrender.com">Open ClaimSaathi</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi">View code</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Test results</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<sub>Independent project with fictional claim records. No money is transferred. No Paytm affiliation.</sub>
+<sub>This independent demo uses fictional records and simulated payments. It is unaffiliated with Paytm.</sub>
 </td>
 </tr>
 </table>
 
 <details>
-<summary>More experiments</summary>
+<summary>More projects and technical writing</summary>
 
-- [GeoSearch AI](https://github.com/Arbaz-hai/GeoSearch-AI) — geospatial search.
-- [Amazon Ergo](https://github.com/Arbaz-hai/Amazon-ergo) — model exploration and benchmarking considerations.
+- [GeoSearch AI](https://github.com/Arbaz-hai/GeoSearch-AI) — Search and compare satellite imagery using visual features, metadata, and maps.
+- [Amazon Ergo](https://github.com/Arbaz-hai/Amazon-ergo) — A review of the model’s architecture, limitations, and published benchmarks.
 
 </details>
 
@@ -75,26 +73,27 @@
 
 <img src="./assets/cinematic-research.svg" width="100%" alt="Research and leadership"/>
 
-- **VALAY** — AI/ML Graduate Trainee Intern; Computer Science & Engineering at GGSIPU.
-- **Mentorship** — 100+ people mentored.
-- **IIIT Delhi** — mentored 50+ hackathon teams, including first-, second- and third-place teams.
-- **Dev Hive** — founder, 2,000+ members across 5+ countries.
-- **IIT Delhi Hackathon** — winner, 2025; Innovation Ambassador, Ministry of Education's Innovation Cell.
+- **Experience** — AI/ML Graduate Trainee Intern at VALAY.
+- **Education** — Computer Science and Engineering at GGSIPU.
+- **Mentorship** — I’ve mentored 100+ people. At IIIT Delhi, I mentored 50+ hackathon teams, including the teams that placed first, second, and third.
+- **Community** — I founded Dev Hive, which brings together 2,000+ members from at least five countries.
+- **Recognition** — I won the 2025 IIT Delhi Hackathon.
+- **Outreach** — Innovation Ambassador for the Ministry of Education’s Innovation Cell.
 
 <details open>
 <summary><strong>Research papers</strong></summary>
 
 **01 · Accuracy–Energy Trade-off Analysis of Lightweight Semantic Segmentation Models for Desert Off-Road Navigation**
 
-Efficient segmentation, inference performance and energy consumption.
+This study compares the accuracy and energy use of lightweight models that segment desert terrain for off-road navigation.
 
 **02 · Comparative Analysis of Transformer Models for Prompt Injection Detection in Autonomous Large Language Model Agents**
 
-Transformer evaluation and agent security. [Research dataset](https://github.com/Arbaz-hai/transformer-prompt-injection-detection-dataset-).
+Which transformer models best detect prompt injection attempts against autonomous AI agents? [Explore the dataset](https://github.com/Arbaz-hai/transformer-prompt-injection-detection-dataset-).
 
 </details>
 
-## Open-source community badges
+## Community badges and memberships
 
 <div align="center">
 
@@ -113,12 +112,12 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 ## Open-source contributions
 
-| Project | Proposed fixes and bug reports |
+| Project | Pull requests and issue reports |
 | --- | --- |
 | GitBuddy | [Share theme preferences across components and follow system changes](https://github.com/Sandipxg/GitBuddy/pull/132) |
-| AstroDex | [Pause altitude decay](https://github.com/Omnikon-Org/Astrodex/pull/2133) · [Name sidebar landmarks](https://github.com/Omnikon-Org/Astrodex/pull/2134) · [Handle incomplete telemetry](https://github.com/Omnikon-Org/Astrodex/pull/2135) |
+| AstroDex | [Pause altitude decay](https://github.com/Omnikon-Org/Astrodex/pull/2133) · [Label sidebars for screen readers](https://github.com/Omnikon-Org/Astrodex/pull/2134) · [Handle incomplete telemetry](https://github.com/Omnikon-Org/Astrodex/pull/2135) |
 | Amplitron | [Warn when microphone capture fails or disconnects](https://github.com/sudip-mondal-2002/Amplitron/pull/523) |
-| videoCall-PeerJs | Reported [permission recovery](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/2), [blank peer IDs](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/3) and [overlapping incoming calls](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/4) |
+| videoCall-PeerJs | Reported [failed camera and microphone requests](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/2), [calls with blank peer IDs](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/3) and [overlapping incoming calls](https://github.com/AbhijeetDev102/videoCall-PeerJs/issues/4) |
 
 ## Kaggle achievements
 
@@ -184,7 +183,7 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 </tr>
 </table>
 
-<sub>23 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<sub>23 Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
@@ -240,7 +239,7 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 </tr>
 </table>
 
-<sub>22 earned LeetCode badges · <a href="https://leetcode.com/u/ArbazLeet/">Official LeetCode profile</a> · Verified December 25, 2026</sub>
+<sub>22 LeetCode badges · <a href="https://leetcode.com/u/ArbazLeet/">Official LeetCode profile</a> · Verified December 25, 2026</sub>
 
 </div>
 
@@ -254,7 +253,7 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 <img src="https://streak-stats.demolab.com/?user=Arbaz-hai&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="Contribution streak"/>
 
-[View my contribution history](https://github.com/Arbaz-hai#year-list-container) · [Public PR report tool](./tools/github-contribution-report)
+[View my contribution history](https://github.com/Arbaz-hai#year-list-container) · [Generate a pull request report](./tools/github-contribution-report)
 
 ### 3D contribution landscape
 
@@ -267,7 +266,7 @@ Transformer evaluation and agent security. [Research dataset](https://github.com
 
 <img src="./assets/cinematic-footer.svg" width="100%" alt="Build with purpose, research with curiosity"/>
 
-**Build with purpose. Research with curiosity. Share what you learn.**
+**I’m open to AI and machine learning engineering roles.**
 
 [Email](mailto:arbazsince2004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arbaz-sheikh-712408339) · [GitHub](https://github.com/Arbaz-hai)
 
