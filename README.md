@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/cinematic-hero.svg" width="100%" alt="Arbaz — AI engineer, researcher and mentor"/>
+<img src="./assets/cinematic-hero.svg" width="100%" alt="Arbaz — AI engineer, researcher and mentor based in Delhi, India"/>
 
 <a href="mailto:arbazsince2004@gmail.com"><img src="./assets/email.svg" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/arbaz-sheikh-712408339"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
@@ -8,7 +8,7 @@
 
 <p><strong>I build AI tools that help researchers check sources and patients track insurance claims.</strong></p>
 
-<img src="./assets/cinematic-impact.svg" width="100%" alt="100+ people mentored, 700+ LeetCode problems, 2,000+ Dev Hive members, 50+ hackathon teams mentored"/>
+<img src="./assets/cinematic-impact.svg" width="100%" alt="200+ hackathon teams mentored, 700+ LeetCode problems solved, 2,000+ students in Dev Hive, 100+ hackathons"/>
 
 </div>
 
@@ -90,9 +90,9 @@
 
 - **Experience** — AI/ML Graduate Trainee Intern at VALAY.
 - **Education** — Computer Science and Engineering at GGSIPU.
-- **Mentorship** — I’ve mentored 100+ people. At IIIT Delhi, I mentored 50+ hackathon teams, including the teams that placed first, second, and third.
-- **Community** — I founded Dev Hive, which brings together 2,000+ members from at least five countries.
-- **Recognition** — I won the 2025 IIT Delhi Hackathon.
+- **Mentorship** — I’ve mentored 200+ hackathon teams, including the top three teams at IIIT Delhi.
+- **Community** — I built Dev Hive into a community of 2,000+ students across at least five countries.
+- **Recognition** — I’ve taken part in 100+ hackathons and won the 2025 IIT Delhi Hackathon.
 - **Outreach** — Innovation Ambassador for the Ministry of Education’s Innovation Cell.
 
 ## Journal articles
@@ -334,8 +334,13 @@ I study how AI models make decisions and where they fall short, from detecting m
 <sub>One tower per day. Taller towers mean more contributions. Updated daily from GitHub.</sub>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake-dark.svg"/>
-<img src="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-lines-still.svg"/>
+  <img src="./assets/activity-lines-motion.svg" width="100%" alt="Monthly pull requests opened, pull request reviews submitted, issues opened and repositories created over the last 12 calendar months."/>
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar-snake-still.svg"/>
+  <img src="./assets/calendar-snake-motion.svg" width="100%" alt="A green snake winds through my GitHub calendar, collecting each day's contributions."/>
 </picture>
 
 <img src="./assets/cinematic-footer.svg" width="100%" alt="Build with purpose, research with curiosity"/>
