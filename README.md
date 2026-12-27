@@ -209,7 +209,16 @@ Which transformer models best detect prompt injection attempts against autonomou
 </tr>
 </table>
 
-<sub>29 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table align="center">
+<tr>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F9c37cceb9f493bb678dd909e988b1456%2FBadge-1.svg?generation=1727462477436270&amp;alt=media" width="85" height="85" alt="Getting Started Competitor badge" title="Getting Started Competitor, earned 2026-12-26"/><br/><sub><strong>Getting Started Competitor</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F45be693e46c3d59a48e65f903aad246b%2FBadge-5.svg?generation=1727462562515977&amp;alt=media" width="85" height="85" alt="Playground Competitor badge" title="Playground Competitor, earned 2026-12-26"/><br/><sub><strong>Playground Competitor</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fa54e9a00d911cc8e70a0d238f00987b0%2FBadge-16.svg?generation=1727463126992533&amp;alt=media" width="85" height="85" alt="Dataset Documenter badge" title="Dataset Documenter, earned 2026-12-26"/><br/><sub><strong>Dataset Documenter</strong></sub></td>
+<td align="center" width="25%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F86ae071ef80050dc0dea1ea2b9ee814c%2FBadge-21.svg?generation=1727467930982303&amp;alt=media" width="85" height="85" alt="Model Variation Creator badge" title="Model Variation Creator, earned 2026-12-26"/><br/><sub><strong>Model Variation Creator</strong></sub></td>
+</tr>
+</table>
+
+<sub>33 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
