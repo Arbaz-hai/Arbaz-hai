@@ -326,7 +326,12 @@ I study how AI models make decisions and where they fall short, from detecting m
 
 ### 3D contribution landscape
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-still.svg"/>
+  <img src="./assets/activity-orbit.svg" width="100%" alt="An animated 3D calendar of my GitHub contributions over the past year. Each tower represents one day."/>
+</picture>
+
+<sub>One tower per day. Taller towers mean more contributions. Updated daily from GitHub.</sub>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arbaz-hai/Arbaz-hai/output/github-contribution-grid-snake-dark.svg"/>

@@ -17,11 +17,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Render animated contribution landscape
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_landscape.py
       - name: Commit 3D contribution chart
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add profile-3d-contrib
+          git add profile-3d-contrib assets/activity-orbit.svg assets/activity-still.svg
           git diff --cached --quiet || git commit -m 'Update 3D contribution chart'
           git push
       - uses: Platane/snk/svg-only@v3

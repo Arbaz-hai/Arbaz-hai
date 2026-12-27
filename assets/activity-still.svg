@@ -1,0 +1,987 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="640" viewBox="0 0 1200 640" role="img">
+<title>523 contributions on 183 days · 28 Dec 2025 – 27 Dec 2026</title>
+<desc>One tower per day. Height follows the square root of contributions. The highest day has 33 contributions.</desc>
+<defs>
+<linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#101e33"/><stop offset=".6" stop-color="#070f1d"/><stop offset="1" stop-color="#10182c"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#285987" stop-opacity=".44"/><stop offset="1" stop-color="#14283a" stop-opacity="0"/></radialGradient>
+<pattern id="stars" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1" fill="#7094c0" opacity=".21"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="1198" height="638" rx="24"/></clipPath>
+<g id="v0">
+<path fill="#0f1a24" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,3.63 -11.72,-5.68Z"></path>
+<path fill="#182838" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-0.32 -4.73,3.63Z"></path>
+<path fill="#21384e" stroke="#385571" stroke-width=".6" d="M-11.72,-5.68 4.73,-9.63 11.72,-0.32 -4.73,3.63Z"></path>
+</g>
+<g id="v1">
+<path fill="#0f3b47" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-17.95 -11.72,-27.26Z"></path>
+<path fill="#185c6f" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-21.91 -4.73,-17.95Z"></path>
+<path fill="#217f99" stroke="#defbff" stroke-width=".6" d="M-11.72,-27.26 4.73,-31.22 11.72,-21.91 -4.73,-17.95Z"></path>
+</g>
+<g id="v2">
+<path fill="#125e5f" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-26.89 -11.72,-36.20Z"></path>
+<path fill="#1d9294" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-30.85 -4.73,-26.89Z"></path>
+<path fill="#28c8cb" stroke="#defbff" stroke-width=".6" d="M-11.72,-36.20 4.73,-40.16 11.72,-30.85 -4.73,-26.89Z"></path>
+</g>
+<g id="v3">
+<path fill="#125e5f" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-33.75 -11.72,-43.06Z"></path>
+<path fill="#1d9294" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-37.71 -4.73,-33.75Z"></path>
+<path fill="#28c8cb" stroke="#defbff" stroke-width=".6" d="M-11.72,-43.06 4.73,-47.02 11.72,-37.71 -4.73,-33.75Z"></path>
+</g>
+<g id="v4">
+<path fill="#2f7165" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-39.54 -11.72,-48.85Z"></path>
+<path fill="#49af9d" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-43.50 -4.73,-39.54Z"></path>
+<path fill="#64f1d8" stroke="#defbff" stroke-width=".6" d="M-11.72,-48.85 4.73,-52.80 11.72,-43.50 -4.73,-39.54Z"></path>
+<path fill="#64f1d8" stroke="none" stroke-width=".6" d="M-4.73,-36.54 11.72,-40.50 11.72,-43.50 -4.73,-39.54Z"></path>
+</g>
+<g id="v5">
+<path fill="#2f7165" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-44.63 -11.72,-53.94Z"></path>
+<path fill="#49af9d" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-48.59 -4.73,-44.63Z"></path>
+<path fill="#64f1d8" stroke="#defbff" stroke-width=".6" d="M-11.72,-53.94 4.73,-57.90 11.72,-48.59 -4.73,-44.63Z"></path>
+<path fill="#64f1d8" stroke="none" stroke-width=".6" d="M-4.73,-41.63 11.72,-45.59 11.72,-48.59 -4.73,-44.63Z"></path>
+</g>
+<g id="v6">
+<path fill="#2f7165" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-49.24 -11.72,-58.55Z"></path>
+<path fill="#49af9d" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-53.20 -4.73,-49.24Z"></path>
+<path fill="#64f1d8" stroke="#defbff" stroke-width=".6" d="M-11.72,-58.55 4.73,-62.51 11.72,-53.20 -4.73,-49.24Z"></path>
+<path fill="#64f1d8" stroke="none" stroke-width=".6" d="M-4.73,-46.24 11.72,-50.20 11.72,-53.20 -4.73,-49.24Z"></path>
+</g>
+<g id="v7">
+<path fill="#2f7165" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-53.48 -11.72,-62.79Z"></path>
+<path fill="#49af9d" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-57.43 -4.73,-53.48Z"></path>
+<path fill="#64f1d8" stroke="#defbff" stroke-width=".6" d="M-11.72,-62.79 4.73,-66.74 11.72,-57.43 -4.73,-53.48Z"></path>
+<path fill="#64f1d8" stroke="none" stroke-width=".6" d="M-4.73,-50.48 11.72,-54.43 11.72,-57.43 -4.73,-53.48Z"></path>
+</g>
+<g id="v9">
+<path fill="#464177" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-61.12 -11.72,-70.43Z"></path>
+<path fill="#6d65ba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-65.08 -4.73,-61.12Z"></path>
+<path fill="#968bff" stroke="#defbff" stroke-width=".6" d="M-11.72,-70.43 4.73,-74.39 11.72,-65.08 -4.73,-61.12Z"></path>
+<path fill="#968bff" stroke="none" stroke-width=".6" d="M-4.73,-58.12 11.72,-62.08 11.72,-65.08 -4.73,-61.12Z"></path>
+</g>
+<g id="v10">
+<path fill="#464177" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-64.63 -11.72,-73.94Z"></path>
+<path fill="#6d65ba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-68.58 -4.73,-64.63Z"></path>
+<path fill="#968bff" stroke="#defbff" stroke-width=".6" d="M-11.72,-73.94 4.73,-77.89 11.72,-68.58 -4.73,-64.63Z"></path>
+<path fill="#968bff" stroke="none" stroke-width=".6" d="M-4.73,-61.63 11.72,-65.58 11.72,-68.58 -4.73,-64.63Z"></path>
+</g>
+<g id="v12">
+<path fill="#464177" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-71.14 -11.72,-80.45Z"></path>
+<path fill="#6d65ba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-75.10 -4.73,-71.14Z"></path>
+<path fill="#968bff" stroke="#defbff" stroke-width=".6" d="M-11.72,-80.45 4.73,-84.41 11.72,-75.10 -4.73,-71.14Z"></path>
+<path fill="#968bff" stroke="none" stroke-width=".6" d="M-4.73,-68.14 11.72,-72.10 11.72,-75.10 -4.73,-71.14Z"></path>
+</g>
+<g id="v14">
+<path fill="#464177" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-77.13 -11.72,-86.44Z"></path>
+<path fill="#6d65ba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-81.09 -4.73,-77.13Z"></path>
+<path fill="#968bff" stroke="#defbff" stroke-width=".6" d="M-11.72,-86.44 4.73,-90.40 11.72,-81.09 -4.73,-77.13Z"></path>
+<path fill="#968bff" stroke="none" stroke-width=".6" d="M-4.73,-74.13 11.72,-78.09 11.72,-81.09 -4.73,-77.13Z"></path>
+</g>
+<g id="v15">
+<path fill="#464177" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-79.97 -11.72,-89.28Z"></path>
+<path fill="#6d65ba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-83.93 -4.73,-79.97Z"></path>
+<path fill="#968bff" stroke="#defbff" stroke-width=".6" d="M-11.72,-89.28 4.73,-93.23 11.72,-83.93 -4.73,-79.97Z"></path>
+<path fill="#968bff" stroke="none" stroke-width=".6" d="M-4.73,-76.97 11.72,-80.93 11.72,-83.93 -4.73,-79.97Z"></path>
+</g>
+<g id="v16">
+<path fill="#6b5077" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-82.71 -11.72,-92.02Z"></path>
+<path fill="#a77dba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-86.67 -4.73,-82.71Z"></path>
+<path fill="#e5acff" stroke="#defbff" stroke-width=".6" d="M-11.72,-92.02 4.73,-95.98 11.72,-86.67 -4.73,-82.71Z"></path>
+<path fill="#e5acff" stroke="none" stroke-width=".6" d="M-4.73,-79.71 11.72,-83.67 11.72,-86.67 -4.73,-82.71Z"></path>
+</g>
+<g id="v18">
+<path fill="#6b5077" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-87.95 -11.72,-97.26Z"></path>
+<path fill="#a77dba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-91.90 -4.73,-87.95Z"></path>
+<path fill="#e5acff" stroke="#defbff" stroke-width=".6" d="M-11.72,-97.26 4.73,-101.21 11.72,-91.90 -4.73,-87.95Z"></path>
+<path fill="#e5acff" stroke="none" stroke-width=".6" d="M-4.73,-84.95 11.72,-88.90 11.72,-91.90 -4.73,-87.95Z"></path>
+</g>
+<g id="v21">
+<path fill="#6b5077" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-95.28 -11.72,-104.59Z"></path>
+<path fill="#a77dba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-99.24 -4.73,-95.28Z"></path>
+<path fill="#e5acff" stroke="#defbff" stroke-width=".6" d="M-11.72,-104.59 4.73,-108.55 11.72,-99.24 -4.73,-95.28Z"></path>
+<path fill="#e5acff" stroke="none" stroke-width=".6" d="M-4.73,-92.28 11.72,-96.24 11.72,-99.24 -4.73,-95.28Z"></path>
+</g>
+<g id="v23">
+<path fill="#6b5077" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-99.89 -11.72,-109.20Z"></path>
+<path fill="#a77dba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-103.85 -4.73,-99.89Z"></path>
+<path fill="#e5acff" stroke="#defbff" stroke-width=".6" d="M-11.72,-109.20 4.73,-113.15 11.72,-103.85 -4.73,-99.89Z"></path>
+<path fill="#e5acff" stroke="none" stroke-width=".6" d="M-4.73,-96.89 11.72,-100.85 11.72,-103.85 -4.73,-99.89Z"></path>
+</g>
+<g id="v24">
+<path fill="#6b5077" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-102.11 -11.72,-111.42Z"></path>
+<path fill="#a77dba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-106.07 -4.73,-102.11Z"></path>
+<path fill="#e5acff" stroke="#defbff" stroke-width=".6" d="M-11.72,-111.42 4.73,-115.38 11.72,-106.07 -4.73,-102.11Z"></path>
+<path fill="#e5acff" stroke="none" stroke-width=".6" d="M-4.73,-99.11 11.72,-103.07 11.72,-106.07 -4.73,-102.11Z"></path>
+</g>
+<g id="v33">
+<path fill="#6b5077" stroke="none" stroke-width=".6" d="M-11.72,-2.68 -4.73,6.63 -4.73,-120.37 -11.72,-129.68Z"></path>
+<path fill="#a77dba" stroke="none" stroke-width=".6" d="M-4.73,6.63 11.72,2.68 11.72,-124.32 -4.73,-120.37Z"></path>
+<path fill="#e5acff" stroke="#defbff" stroke-width=".6" d="M-11.72,-129.68 4.73,-133.63 11.72,-124.32 -4.73,-120.37Z"></path>
+<path fill="#e5acff" stroke="none" stroke-width=".6" d="M-4.73,-117.37 11.72,-121.32 11.72,-124.32 -4.73,-120.37Z"></path>
+</g>
+</defs><g clip-path="url(#frame)" font-family="Segoe UI, DejaVu Sans, sans-serif">
+<rect width="1200" height="640" fill="url(#sky)"/><rect width="1200" height="640" fill="url(#stars)"/>
+<ellipse cx="620" cy="320" rx="640" ry="325" fill="url(#halo)"/>
+<text x="50" y="56" fill="#73e9db" font-size="18" letter-spacing="4" font-weight="700">GITHUB ACTIVITY</text>
+<text x="46" y="118" font-size="52" font-weight="700" fill="#ecf5ff">523 contributions</text>
+<text x="50" y="158" font-size="22" fill="#aec5df">28 Dec 2025 – 27 Dec 2026</text>
+<text x="50" y="203" font-size="21" fill="#c7dcf3">183 active days  ·  33 on the busiest day</text>
+<g transform="translate(600 342)">
+<path fill="#050b14" stroke="none" stroke-width=".6" d="M-536.46,99.16 475.50,-144.29 536.46,-63.16 -475.50,180.29Z"></path>
+<path fill="#182c46" stroke="none" stroke-width=".6" d="M-536.46,82.16 -475.50,163.29 -475.50,174.29 -536.46,93.16Z"></path>
+<path fill="#20435d" stroke="none" stroke-width=".6" d="M-475.50,163.29 536.46,-80.16 536.46,-69.16 -475.50,174.29Z"></path>
+<path fill="#0b1729" stroke="#5394ab" stroke-width=".6" d="M-536.46,82.16 475.50,-161.29 536.46,-80.16 -475.50,163.29Z"></path>
+<g transform="translate(490.51,-118.00)">
+<g transform="translate(-24.06,-32.03)"><title>2026-12-27 · 23</title><use xlink:href="#v23"/>
+</g>
+</g>
+<g transform="translate(471.64,-113.47)">
+<g transform="translate(-24.06,-32.03)"><title>2026-12-20 · 6</title><use xlink:href="#v6"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-12-21 · 5</title><use xlink:href="#v5"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-12-22 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-12-23 · 24</title><use xlink:href="#v24"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-12-24 · 16</title><use xlink:href="#v16"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-12-25 · 18</title><use xlink:href="#v18"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-12-26 · 21</title><use xlink:href="#v21"/>
+</g>
+</g>
+<g transform="translate(452.78,-108.93)">
+<g transform="translate(-24.06,-32.03)"><title>2026-12-13 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-12-14 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-12-15 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-12-16 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-12-17 · 14</title><use xlink:href="#v14"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-12-18 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-12-19 · 7</title><use xlink:href="#v7"/>
+</g>
+</g>
+<g transform="translate(433.91,-104.39)">
+<g transform="translate(-24.06,-32.03)"><title>2026-12-06 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-12-07 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-12-08 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-12-09 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-12-10 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-12-11 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-12-12 · 10</title><use xlink:href="#v10"/>
+</g>
+</g>
+<g transform="translate(415.05,-99.85)">
+<g transform="translate(-24.06,-32.03)"><title>2026-11-29 · 10</title><use xlink:href="#v10"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-11-30 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-12-01 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-12-02 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-12-03 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-12-04 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-12-05 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(396.18,-95.31)">
+<g transform="translate(-24.06,-32.03)"><title>2026-11-22 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-11-23 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-11-24 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-11-25 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-11-26 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-11-27 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-11-28 · 3</title><use xlink:href="#v3"/>
+</g>
+</g>
+<g transform="translate(377.31,-90.77)">
+<g transform="translate(-24.06,-32.03)"><title>2026-11-15 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-11-16 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-11-17 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-11-18 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-11-19 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-11-20 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-11-21 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(358.45,-86.23)">
+<g transform="translate(-24.06,-32.03)"><title>2026-11-08 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-11-09 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-11-10 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-11-11 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-11-12 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-11-13 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-11-14 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(339.58,-81.70)">
+<g transform="translate(-24.06,-32.03)"><title>2026-11-01 · 7</title><use xlink:href="#v7"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-11-02 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-11-03 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-11-04 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-11-05 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-11-06 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-11-07 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(320.72,-77.16)">
+<g transform="translate(-24.06,-32.03)"><title>2026-10-25 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-10-26 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-10-27 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-10-28 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-10-29 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-10-30 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-10-31 · 3</title><use xlink:href="#v3"/>
+</g>
+</g>
+<g transform="translate(301.85,-72.62)">
+<g transform="translate(-24.06,-32.03)"><title>2026-10-18 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-10-19 · 6</title><use xlink:href="#v6"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-10-20 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-10-21 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-10-22 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-10-23 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-10-24 · 5</title><use xlink:href="#v5"/>
+</g>
+</g>
+<g transform="translate(282.99,-68.08)">
+<g transform="translate(-24.06,-32.03)"><title>2026-10-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-10-12 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-10-13 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-10-14 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-10-15 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-10-16 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-10-17 · 4</title><use xlink:href="#v4"/>
+</g>
+</g>
+<g transform="translate(264.12,-63.54)">
+<g transform="translate(-24.06,-32.03)"><title>2026-10-04 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-10-05 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-10-06 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-10-07 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-10-08 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-10-09 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-10-10 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(245.25,-59.00)">
+<g transform="translate(-24.06,-32.03)"><title>2026-09-27 · 15</title><use xlink:href="#v15"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-09-28 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-09-29 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-09-30 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-10-01 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-10-02 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-10-03 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(226.39,-54.46)">
+<g transform="translate(-24.06,-32.03)"><title>2026-09-20 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-09-21 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-09-22 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-09-23 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-09-24 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-09-25 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-09-26 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(207.52,-49.92)">
+<g transform="translate(-24.06,-32.03)"><title>2026-09-13 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-09-14 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-09-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-09-16 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-09-17 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-09-18 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-09-19 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(188.66,-45.39)">
+<g transform="translate(-24.06,-32.03)"><title>2026-09-06 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-09-07 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-09-08 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-09-09 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-09-10 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-09-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-09-12 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(169.79,-40.85)">
+<g transform="translate(-24.06,-32.03)"><title>2026-08-30 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-08-31 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-09-01 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-09-02 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-09-03 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-09-04 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-09-05 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(150.93,-36.31)">
+<g transform="translate(-24.06,-32.03)"><title>2026-08-23 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-08-24 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-08-25 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-08-26 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-08-27 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-08-28 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-08-29 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(132.06,-31.77)">
+<g transform="translate(-24.06,-32.03)"><title>2026-08-16 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-08-17 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-08-18 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-08-19 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-08-20 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-08-21 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-08-22 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(113.19,-27.23)">
+<g transform="translate(-24.06,-32.03)"><title>2026-08-09 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-08-10 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-08-11 · 12</title><use xlink:href="#v12"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-08-12 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-08-13 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-08-14 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-08-15 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(94.33,-22.69)">
+<g transform="translate(-24.06,-32.03)"><title>2026-08-02 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-08-03 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-08-04 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-08-05 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-08-06 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-08-07 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-08-08 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(75.46,-18.15)">
+<g transform="translate(-24.06,-32.03)"><title>2026-07-26 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-07-27 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-07-28 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-07-29 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-07-30 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-07-31 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-08-01 · 2</title><use xlink:href="#v2"/>
+</g>
+</g>
+<g transform="translate(56.60,-13.62)">
+<g transform="translate(-24.06,-32.03)"><title>2026-07-19 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-07-20 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-07-21 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-07-22 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-07-23 · 3</title><use xlink:href="#v3"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-07-24 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-07-25 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(37.73,-9.08)">
+<g transform="translate(-24.06,-32.03)"><title>2026-07-12 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-07-13 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-07-14 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-07-15 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-07-16 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-07-17 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-07-18 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(18.87,-4.54)">
+<g transform="translate(-24.06,-32.03)"><title>2026-07-05 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-07-06 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-07-07 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-07-08 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-07-09 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-07-10 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-07-11 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(0.00,0.00)">
+<g transform="translate(-24.06,-32.03)"><title>2026-06-28 · 10</title><use xlink:href="#v10"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-06-29 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-06-30 · 6</title><use xlink:href="#v6"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-07-01 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-07-02 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-07-03 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-07-04 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(-18.87,4.54)">
+<g transform="translate(-24.06,-32.03)"><title>2026-06-21 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-06-22 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-06-23 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-06-24 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-06-25 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-06-26 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-06-27 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(-37.73,9.08)">
+<g transform="translate(-24.06,-32.03)"><title>2026-06-14 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-06-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-06-16 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-06-17 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-06-18 · 33</title><use xlink:href="#v33"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-06-19 · 12</title><use xlink:href="#v12"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-06-20 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(-56.60,13.62)">
+<g transform="translate(-24.06,-32.03)"><title>2026-06-07 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-06-08 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-06-09 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-06-10 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-06-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-06-12 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-06-13 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-75.46,18.15)">
+<g transform="translate(-24.06,-32.03)"><title>2026-05-31 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-06-01 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-06-02 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-06-03 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-06-04 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-06-05 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-06-06 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-94.33,22.69)">
+<g transform="translate(-24.06,-32.03)"><title>2026-05-24 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-05-25 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-05-26 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-05-27 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-05-28 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-05-29 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-05-30 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-113.19,27.23)">
+<g transform="translate(-24.06,-32.03)"><title>2026-05-17 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-05-18 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-05-19 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-05-20 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-05-21 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-05-22 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-05-23 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-132.06,31.77)">
+<g transform="translate(-24.06,-32.03)"><title>2026-05-10 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-05-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-05-12 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-05-13 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-05-14 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-05-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-05-16 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-150.93,36.31)">
+<g transform="translate(-24.06,-32.03)"><title>2026-05-03 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-05-04 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-05-05 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-05-06 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-05-07 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-05-08 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-05-09 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-169.79,40.85)">
+<g transform="translate(-24.06,-32.03)"><title>2026-04-26 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-04-27 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-04-28 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-04-29 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-04-30 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-05-01 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-05-02 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-188.66,45.39)">
+<g transform="translate(-24.06,-32.03)"><title>2026-04-19 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-04-20 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-04-21 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-04-22 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-04-23 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-04-24 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-04-25 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-207.52,49.92)">
+<g transform="translate(-24.06,-32.03)"><title>2026-04-12 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-04-13 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-04-14 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-04-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-04-16 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-04-17 · 9</title><use xlink:href="#v9"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-04-18 · 16</title><use xlink:href="#v16"/>
+</g>
+</g>
+<g transform="translate(-226.39,54.46)">
+<g transform="translate(-24.06,-32.03)"><title>2026-04-05 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-04-06 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-04-07 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-04-08 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-04-09 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-04-10 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-04-11 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-245.25,59.00)">
+<g transform="translate(-24.06,-32.03)"><title>2026-03-29 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-03-30 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-03-31 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-04-01 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-04-02 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-04-03 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-04-04 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-264.12,63.54)">
+<g transform="translate(-24.06,-32.03)"><title>2026-03-22 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-03-23 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-03-24 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-03-25 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-03-26 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-03-27 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-03-28 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-282.99,68.08)">
+<g transform="translate(-24.06,-32.03)"><title>2026-03-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-03-16 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-03-17 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-03-18 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-03-19 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-03-20 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-03-21 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-301.85,72.62)">
+<g transform="translate(-24.06,-32.03)"><title>2026-03-08 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-03-09 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-03-10 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-03-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-03-12 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-03-13 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-03-14 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-320.72,77.16)">
+<g transform="translate(-24.06,-32.03)"><title>2026-03-01 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-03-02 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-03-03 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-03-04 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-03-05 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-03-06 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-03-07 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-339.58,81.70)">
+<g transform="translate(-24.06,-32.03)"><title>2026-02-22 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-02-23 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-02-24 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-02-25 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-02-26 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-02-27 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-02-28 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-358.45,86.23)">
+<g transform="translate(-24.06,-32.03)"><title>2026-02-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-02-16 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-02-17 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-02-18 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-02-19 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-02-20 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-02-21 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-377.31,90.77)">
+<g transform="translate(-24.06,-32.03)"><title>2026-02-08 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-02-09 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-02-10 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-02-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-02-12 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-02-13 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-02-14 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-396.18,95.31)">
+<g transform="translate(-24.06,-32.03)"><title>2026-02-01 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-02-02 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-02-03 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-02-04 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-02-05 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-02-06 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-02-07 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-415.05,99.85)">
+<g transform="translate(-24.06,-32.03)"><title>2026-01-25 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-01-26 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-01-27 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-01-28 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-01-29 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-01-30 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-01-31 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-433.91,104.39)">
+<g transform="translate(-24.06,-32.03)"><title>2026-01-18 · 1</title><use xlink:href="#v1"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-01-19 · 2</title><use xlink:href="#v2"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-01-20 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-01-21 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-01-22 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-01-23 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-01-24 · 1</title><use xlink:href="#v1"/>
+</g>
+</g>
+<g transform="translate(-452.78,108.93)">
+<g transform="translate(-24.06,-32.03)"><title>2026-01-11 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-01-12 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-01-13 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-01-14 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-01-15 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-01-16 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-01-17 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-471.64,113.47)">
+<g transform="translate(-24.06,-32.03)"><title>2026-01-04 · 7</title><use xlink:href="#v7"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2026-01-05 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2026-01-06 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2026-01-07 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-01-08 · 4</title><use xlink:href="#v4"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-01-09 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-01-10 · 0</title><use xlink:href="#v0"/>
+</g>
+</g>
+<g transform="translate(-490.51,118.00)">
+<g transform="translate(-24.06,-32.03)"><title>2025-12-28 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-16.04,-21.35)"><title>2025-12-29 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(-8.02,-10.68)"><title>2025-12-30 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(0.00,0.00)"><title>2025-12-31 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(8.02,10.68)"><title>2026-01-01 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(16.04,21.35)"><title>2026-01-02 · 0</title><use xlink:href="#v0"/>
+</g>
+<g transform="translate(24.06,32.03)"><title>2026-01-03 · 6</title><use xlink:href="#v6"/>
+</g>
+</g>
+<g transform="translate(-451.21,170.31)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Jan</text></g>
+<g transform="translate(-356.88,147.62)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Feb</text></g>
+<g transform="translate(-281.42,129.47)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Mar</text></g>
+<g transform="translate(-205.95,111.31)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Apr</text></g>
+<g transform="translate(-130.49,93.16)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">May</text></g>
+<g transform="translate(-36.16,70.46)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Jun</text></g>
+<g transform="translate(39.30,52.31)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Jul</text></g>
+<g transform="translate(114.77,34.15)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Aug</text></g>
+<g transform="translate(209.09,11.46)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Sep</text></g>
+<g transform="translate(284.56,-6.69)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Oct</text></g>
+<g transform="translate(378.89,-29.39)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Nov</text></g>
+<g transform="translate(454.35,-47.54)"><text y="22" text-anchor="middle" font-size="17" fill="#b7cbe2">Dec</text></g>
+</g><path d="M48 564H1152" stroke="#30445e"/>
+<text x="50" y="610" fill="#a4bedb" font-size="19">Contributions per day</text>
+<rect x="390" y="592" width="20" height="20" rx="4" fill="#21384e"/><text x="422" y="609" font-size="18" fill="#dfedff">0</text>
+<rect x="523" y="592" width="20" height="20" rx="4" fill="#217f99"/><text x="555" y="609" font-size="18" fill="#dfedff">1</text>
+<rect x="656" y="592" width="20" height="20" rx="4" fill="#28c8cb"/><text x="688" y="609" font-size="18" fill="#dfedff">2–3</text>
+<rect x="789" y="592" width="20" height="20" rx="4" fill="#64f1d8"/><text x="821" y="609" font-size="18" fill="#dfedff">4–7</text>
+<rect x="922" y="592" width="20" height="20" rx="4" fill="#968bff"/><text x="954" y="609" font-size="18" fill="#dfedff">8–15</text>
+<rect x="1055" y="592" width="20" height="20" rx="4" fill="#e5acff"/><text x="1087" y="609" font-size="18" fill="#dfedff">16+</text>
+</g><rect x="1" y="1" width="1198" height="638" rx="24" fill="none" stroke="#2b435e" stroke-width="2"/></svg>
