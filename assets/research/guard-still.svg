@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="322" viewBox="0 0 720 322" role="img">
+<title>AGENT SECURITY</title>
+<defs>
+<radialGradient id="bg"><stop stop-color="#71d7ff" stop-opacity=".16"/><stop offset="1" stop-color="#08131f" stop-opacity="0"/></radialGradient>
+<radialGradient id="bead" cx=".3" cy=".25" r=".75"><stop stop-color="white"/><stop offset=".45" stop-color="#71d7ff"/><stop offset="1" stop-color="#224460"/></radialGradient>
+<linearGradient id="ink"><stop stop-color="#71d7ff" stop-opacity=".25"/><stop offset=".5" stop-color="#71d7ff"/><stop offset="1" stop-color="#e6f6ff" stop-opacity=".6"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#6098c4" opacity=".28"/></pattern>
+<clipPath id="clip"><rect width="720" height="322" rx="22"/></clipPath>
+</defs>
+
+<g clip-path="url(#clip)">
+<rect width="720" height="322" fill="#08131f"/><rect width="720" height="322" fill="url(#grid)"/><ellipse cx="360" cy="140" rx="330" ry="190" fill="url(#bg)"/>
+<path d="M26 46V26H46 M674 26H694V46" fill="none" stroke="#71d7ff" stroke-width="2"/>
+<text x="663" y="50" text-anchor="end" font-family="monospace" font-size="19" fill="#71d7ff">03</text>
+<path d="M42 260H678" stroke="#274057"/>
+<text x="360" y="298" text-anchor="middle" font-size="24" letter-spacing="3" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#71d7ff">AGENT SECURITY</text>
+<path fill="none" stroke="#71d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" d="M273.4,84.1 339.9,105.0 335.7,156.9 318.2,192.1 267.1,231.4 219.4,192.1 204.9,156.9 205.0,105.0 273.4,84.1" class="still"/>
+
+<circle fill="url(#bead)" cx="339.9" cy="105.0" r="4.2" class="still"/>
+
+<circle fill="url(#bead)" cx="267.1" cy="231.4" r="4.7" class="still"/>
+
+<circle fill="url(#bead)" cx="205.0" cy="105.0" r="4.2" class="still"/>
+
+<path fill="none" stroke="#71d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.44999999999999996" d="M315.2,73.2 384.5,94.7 381.3,148.2 363.9,184.5 311.9,225.0 261.6,184.5 245.9,148.2 245.0,94.7 315.2,73.2" class="still"/>
+
+<circle fill="url(#bead)" cx="384.5" cy="94.7" r="4.4" class="still"/>
+
+<circle fill="url(#bead)" cx="311.9" cy="225.0" r="5.0" class="still"/>
+
+<circle fill="url(#bead)" cx="245.0" cy="94.7" r="4.4" class="still"/>
+
+<path fill="none" stroke="#71d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" d="M360.0,61.5 432.2,83.6 430.1,138.8 413.0,176.2 360.0,218.1 307.0,176.2 289.9,138.8 287.8,83.6 360.0,61.5" class="still"/>
+
+<circle fill="url(#bead)" cx="432.2" cy="83.6" r="4.8" class="still"/>
+
+<circle fill="url(#bead)" cx="360.0" cy="218.1" r="5.4" class="still"/>
+
+<circle fill="url(#bead)" cx="287.8" cy="83.6" r="4.8" class="still"/>
+
+<path fill="none" stroke="#71d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" d="M408.0,49.0 483.3,71.8 482.6,128.7 465.8,167.3 411.8,210.6 355.8,167.3 337.1,128.7 333.7,71.8 408.0,49.0" class="still"/>
+
+<circle fill="url(#bead)" cx="483.3" cy="71.8" r="5.1" class="still"/>
+
+<circle fill="url(#bead)" cx="411.8" cy="210.6" r="5.8" class="still"/>
+
+<circle fill="url(#bead)" cx="333.7" cy="71.8" r="5.1" class="still"/>
+
+<path fill="none" stroke="#71d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8999999999999999" d="M459.5,35.6 538.3,59.1 539.2,117.8 522.8,157.8 467.8,202.6 408.4,157.8 388.1,117.8 383.1,59.1 459.5,35.6" class="still"/>
+
+<path fill="none" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="1" d="M428.7,107.8 454.5,132.0 498.3,88.0" class="still"/>
+
+<circle fill="url(#bead)" cx="538.3" cy="59.1" r="5.5" class="still"/>
+
+<circle fill="url(#bead)" cx="467.8" cy="202.6" r="6.3" class="still"/>
+
+<circle fill="url(#bead)" cx="383.1" cy="59.1" r="5.5" class="still"/>
+
+</g></svg>

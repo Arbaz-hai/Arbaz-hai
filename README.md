@@ -95,18 +95,56 @@
 - **Recognition** — I won the 2025 IIT Delhi Hackathon.
 - **Outreach** — Innovation Ambassador for the Ministry of Education’s Innovation Cell.
 
-<details open>
-<summary><strong>Research papers</strong></summary>
+## Journal articles
 
-**01 · Accuracy–Energy Trade-off Analysis of Lightweight Semantic Segmentation Models for Desert Off-Road Navigation**
+I study how AI models make decisions and where they fall short, from detecting malicious instructions to navigating rough terrain on a limited energy budget.
 
-This study compares the accuracy and energy use of lightweight models that segment desert terrain for off-road navigation.
-
-**02 · Comparative Analysis of Transformer Models for Prompt Injection Detection in Autonomous Large Language Model Agents**
-
-Which transformer models best detect prompt injection attempts against autonomous AI agents? [Explore the dataset](https://github.com/Arbaz-hai/transformer-prompt-injection-detection-dataset-).
-
-</details>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/research/graph-still.svg"/>
+<img src="./assets/research/graph.svg" width="100%" alt="Rotating graph of connected nodes"/>
+</picture>
+<p><strong>Advances in Graph Convolutional Network Architectures for Node Classification: A Systematic Review of Spectral, Spatial, Transformer, and Topology-Aware Paradigms</strong></p>
+<p>How do spectral, spatial and transformer models use a node’s neighbors to classify it? This review compares those approaches with methods that also account for graph topology.</p>
+<sub>Journal of Artificial Intelligence Research &amp; Advances · 13(3) · 2026</sub><br/>
+<a href="https://journals.stmjournals.com/archive/joaira/">Journal archive</a>
+</td>
+<td width="50%" valign="top">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/research/health-still.svg"/>
+<img src="./assets/research/health.svg" width="100%" alt="Rotating double helix"/>
+</picture>
+<p><strong>An Explainable Machine Learning-Based Integrated Predictive Framework for Early Risk Stratification of Lifestyle Diseases Using Multi-Source Healthcare Data</strong></p>
+<p>This study combines multiple sources of health data to estimate risk and explain which factors influence each prediction.</p>
+<sub>Cureus Journal of Computer Science · 28 October 2026</sub><br/>
+<a href="https://doi.org/10.7759/s44389-026-00343-0">Read paper</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/research/guard-still.svg"/>
+<img src="./assets/research/guard.svg" width="100%" alt="Layered shields with a check mark"/>
+</picture>
+<p><strong>Comparative Analysis of Transformer Models for Prompt Injection Detection in Autonomous Large Language Model Agents</strong></p>
+<p>We compared five transformer models on a binary classification task. Can the model distinguish an ordinary prompt from an attempt to override an agent’s instructions?</p>
+<sub>Cureus Journal of Computer Science · 20 October 2026</sub><br/>
+<a href="https://doi.org/10.7759/s44389-026-00329-y">Read paper</a> · <a href="https://github.com/Arbaz-hai/transformer-prompt-injection-detection-dataset-">Dataset</a>
+</td>
+<td width="50%" valign="top">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="./assets/research/terrain-still.svg"/>
+<img src="./assets/research/terrain.svg" width="100%" alt="Route across a three-dimensional terrain mesh"/>
+</picture>
+<p><strong>Accuracy–Energy Trade-off Analysis of Lightweight Semantic Segmentation Models for Desert Off-Road Navigation</strong></p>
+<p>How much energy does a model need to map a desert scene pixel by pixel? We compared segmentation accuracy with the energy cost of inference for off-road navigation.</p>
+<sub>Cureus Journal of Computer Science · 14 July 2026</sub><br/>
+<a href="https://doi.org/10.7759/s44389-026-00159-y">Read paper</a>
+</td>
+</tr>
+</table>
 
 ## Community badges and memberships
 

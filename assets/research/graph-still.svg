@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="322" viewBox="0 0 720 322" role="img">
+<title>GRAPH LEARNING</title>
+<defs>
+<radialGradient id="bg"><stop stop-color="#bb9cff" stop-opacity=".16"/><stop offset="1" stop-color="#08131f" stop-opacity="0"/></radialGradient>
+<radialGradient id="bead" cx=".3" cy=".25" r=".75"><stop stop-color="white"/><stop offset=".45" stop-color="#bb9cff"/><stop offset="1" stop-color="#224460"/></radialGradient>
+<linearGradient id="ink"><stop stop-color="#bb9cff" stop-opacity=".25"/><stop offset=".5" stop-color="#bb9cff"/><stop offset="1" stop-color="#e6f6ff" stop-opacity=".6"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#6098c4" opacity=".28"/></pattern>
+<clipPath id="clip"><rect width="720" height="322" rx="22"/></clipPath>
+</defs>
+
+<g clip-path="url(#clip)">
+<rect width="720" height="322" fill="#08131f"/><rect width="720" height="322" fill="url(#grid)"/><ellipse cx="360" cy="140" rx="330" ry="190" fill="url(#bg)"/>
+<path d="M26 46V26H46 M674 26H694V46" fill="none" stroke="#bb9cff" stroke-width="2"/>
+<text x="663" y="50" text-anchor="end" font-family="monospace" font-size="19" fill="#bb9cff">01</text>
+<path d="M42 260H678" stroke="#274057"/>
+<text x="360" y="298" text-anchor="middle" font-size="24" letter-spacing="3" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#bb9cff">GRAPH LEARNING</text>
+<path fill="none" stroke="#bb9cff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" d="M322.0,41.3 389.0,50.0M365.1,88.0 389.0,50.0M407.7,43.6 389.0,50.0M407.7,43.6 322.0,41.3M281.7,82.2 322.0,41.3M429.9,101.1 389.0,50.0M429.9,101.1 365.1,88.0M332.7,49.8 322.0,41.3M332.7,49.8 407.7,43.6M319.3,127.1 365.1,88.0M319.3,127.1 281.7,82.2M459.8,89.8 407.7,43.6M459.8,89.8 429.9,101.1M258.2,94.9 322.0,41.3M258.2,94.9 281.7,82.2M400.5,148.7 365.1,88.0M400.5,148.7 429.9,101.1M397.3,82.4 407.7,43.6M397.3,82.4 332.7,49.8M271.1,149.2 281.7,82.2M271.1,149.2 319.3,127.1M464.5,146.2 429.9,101.1M464.5,146.2 459.8,89.8M288.9,112.7 332.7,49.8M288.9,112.7 258.2,94.9M347.7,183.1 319.3,127.1M347.7,183.1 400.5,148.7M449.6,136.7 459.8,89.8M449.6,136.7 397.3,82.4M254.7,166.1 258.2,94.9M254.7,166.1 271.1,149.2M426.2,193.8 400.5,148.7M426.2,193.8 464.5,146.2M354.8,150.9 397.3,82.4M354.8,150.9 288.9,112.7M305.7,207.3 271.1,149.2M305.7,207.3 347.7,183.1M305.7,207.3 254.7,166.1M446.1,193.9 464.5,146.2M446.1,193.9 449.6,136.7M446.1,193.9 426.2,193.8M292.6,192.7 288.9,112.7M292.6,192.7 254.7,166.1M292.6,192.7 354.8,150.9M373.7,227.0 347.7,183.1M373.7,227.0 426.2,193.8M373.7,227.0 305.7,207.3M388.1,208.2 449.6,136.7M388.1,208.2 354.8,150.9M388.1,208.2 446.1,193.9M388.1,208.2 292.6,192.7M330.3,229.6 305.7,207.3M330.3,229.6 292.6,192.7M330.3,229.6 373.7,227.0M330.3,229.6 388.1,208.2" class="still"/>
+
+<circle fill="url(#bead)" cx="389.0" cy="50.0" r="7.4" class="still"/>
+
+<circle fill="url(#bead)" cx="322.0" cy="41.3" r="5.0" class="still"/>
+
+<circle fill="url(#bead)" cx="365.1" cy="88.0" r="4.0" class="still"/>
+
+<circle fill="url(#bead)" cx="407.7" cy="43.6" r="5.4" class="still"/>
+
+<circle fill="url(#bead)" cx="281.7" cy="82.2" r="7.3" class="still"/>
+
+<circle fill="url(#bead)" cx="429.9" cy="101.1" r="4.2" class="still"/>
+
+<circle fill="url(#bead)" cx="332.7" cy="49.8" r="6.1" class="still"/>
+
+<circle fill="url(#bead)" cx="319.3" cy="127.1" r="3.9" class="still"/>
+
+<circle fill="url(#bead)" cx="459.8" cy="89.8" r="8.5" class="still"/>
+
+<circle fill="url(#bead)" cx="258.2" cy="94.9" r="5.4" class="still"/>
+
+<circle fill="url(#bead)" cx="400.5" cy="148.7" r="3.9" class="still"/>
+
+<circle fill="url(#bead)" cx="397.3" cy="82.4" r="6.5" class="still"/>
+
+<circle fill="url(#bead)" cx="271.1" cy="149.2" r="7.0" class="still"/>
+
+<circle fill="url(#bead)" cx="464.5" cy="146.2" r="4.7" class="still"/>
+
+<circle fill="url(#bead)" cx="288.9" cy="112.7" r="6.4" class="still"/>
+
+<circle fill="url(#bead)" cx="347.7" cy="183.1" r="4.0" class="still"/>
+
+<circle fill="url(#bead)" cx="449.6" cy="136.7" r="9.8" class="still"/>
+
+<circle fill="url(#bead)" cx="254.7" cy="166.1" r="5.2" class="still"/>
+
+<circle fill="url(#bead)" cx="426.2" cy="193.8" r="4.4" class="still"/>
+
+<circle fill="url(#bead)" cx="354.8" cy="150.9" r="6.8" class="still"/>
+
+<circle fill="url(#bead)" cx="305.7" cy="207.3" r="7.1" class="still"/>
+
+<circle fill="url(#bead)" cx="446.1" cy="193.9" r="5.5" class="still"/>
+
+<circle fill="url(#bead)" cx="292.6" cy="192.7" r="6.0" class="still"/>
+
+<circle fill="url(#bead)" cx="373.7" cy="227.0" r="4.6" class="still"/>
+
+<circle fill="url(#bead)" cx="388.1" cy="208.2" r="9.7" class="still"/>
+
+<circle fill="url(#bead)" cx="330.3" cy="229.6" r="5.3" class="still"/>
+
+</g></svg>
