@@ -256,7 +256,19 @@ I study how AI models make decisions and where they fall short, from detecting m
 </tr>
 </table>
 
-<sub>33 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
+<table align="center">
+<tr>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fb05e17f63f2eead904a1f04d05bb51a6%2FBadge.svg?generation=1727458564383731&amp;alt=media" width="85" height="85" alt="Competitor badge" title="Competitor, earned 2026-12-27"/><br/><sub><strong>Competitor</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F33a465e5bfb87721b4d97d899c717eb4%2FBadge-3.svg?generation=1727462497490072&amp;alt=media" width="85" height="85" alt="Research Competitor badge" title="Research Competitor, earned 2026-12-27"/><br/><sub><strong>Research Competitor</strong></sub></td>
+<td align="center" width="33%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F08aa345b8928ae96e21ee3586021500e%2FBadge-8.svg?generation=1727462754402917&amp;alt=media" width="85" height="85" alt="Code Submitter badge" title="Code Submitter, earned 2026-12-27"/><br/><sub><strong>Code Submitter</strong></sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Fff9deaf1d60cccab4d87ede7625675ab%2FBadge-23.svg?generation=1727467981199826&amp;alt=media" width="85" height="85" alt="Model Documenter badge" title="Model Documenter, earned 2026-12-27"/><br/><sub><strong>Model Documenter</strong></sub></td>
+<td align="center" width="50%"><img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2Feb028e2f7e6b3e2bef2b3682f6919224%2FBadge-25.svg?generation=1727468044501552&amp;alt=media" width="85" height="85" alt="Competition Modeler badge" title="Competition Modeler, earned 2026-12-27"/><br/><sub><strong>Competition Modeler</strong></sub></td>
+</tr>
+</table>
+
+<sub>38 earned Kaggle badges · <a href="https://www.kaggle.com/arbazdevhive">My Kaggle profile</a> · <a href="https://www.kaggle.com/progression/badges">Official Kaggle badge artwork and criteria</a></sub>
 
 </div>
 
