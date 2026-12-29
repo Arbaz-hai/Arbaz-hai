@@ -22,7 +22,7 @@
 <p><strong>Financial research</strong></p>
 <p>Argus builds a timeline from company filings and news reports. Compare competing explanations for an event and check the sources behind each one.</p>
 <p><strong>Built with</strong><br/>LangGraph · FastAPI · pandas</p>
-<a href="https://argus-ai-arbaz.onrender.com">Open Argus AI</a> · <a href="https://github.com/Arbaz-hai/Argus">View code</a>
+<a href="https://web-sage-ten-18.vercel.app">Open Argus AI</a> · <a href="https://github.com/Arbaz-hai/Argus">View code</a>
 </td>
 </tr>
 </table>
