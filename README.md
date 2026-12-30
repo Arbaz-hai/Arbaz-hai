@@ -32,10 +32,10 @@
 <td width="46%" valign="middle"><a href="https://github.com/Arbaz-hai/design_management_library"><img src="./assets/dml.webp" width="100%" alt="Design Management Library project image"/></a></td>
 <td width="54%" valign="top">
 <h2>02 · <a href="https://github.com/Arbaz-hai/design_management_library">Design Management Library</a></h2>
-<p><strong>Search for floor plans and design assets</strong></p>
-<p>Explore four original floor plans in the public catalogue. The local research version lets you search 15,000+ design assets by caption, spoken query, or visual similarity.</p>
+<p><strong>Search interior photographs</strong></p>
+<p>Search 15,482 research photographs across 67 categories by keyword or voice. The local version also finds visually similar designs.</p>
 <p><strong>Built with</strong><br/>CLIP · Whisper · SQLite FTS5</p>
-<a href="https://design-library-arbaz.onrender.com">Browse public floor plans</a> · <a href="https://github.com/Arbaz-hai/design_management_library">View code</a>
+<a href="https://web-sage-ten-18.vercel.app/open/dml">Explore the design library</a> · <a href="https://github.com/Arbaz-hai/design_management_library">View code</a>
 </td>
 </tr>
 </table>
@@ -49,7 +49,7 @@
 <p>Speak or type a question about a pending claim. ClaimIT shows which document is missing, asks before sharing it, and tracks the claim through hospital review and payout confirmation.</p>
 <p>Reviewers can request corrections. Patients can download a PDF summary once the review is complete.</p>
 <p><strong>Built with</strong><br/>Python · FastAPI · LangGraph · Whisper · SQLite</p>
-<a href="https://claimsaathi-arbaz.onrender.com">Open ClaimSaathi</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi">View code</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Test results</a>
+<a href="https://web-sage-ten-18.vercel.app/open/claimsaathi">Open ClaimSaathi</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi">View code</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi/blob/main/docs/pipeline.md">Pipeline</a> · <a href="https://github.com/Arbaz-hai/ClaimSaathi#verified-results">Test results</a>
 </td>
 </tr>
 <tr>
