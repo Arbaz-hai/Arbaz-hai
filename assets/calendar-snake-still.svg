@@ -742,7 +742,9 @@
 </rect>
 <rect x="1112" y="126" rx="4" width="16" height="16" fill="#28c8cb"><title>2026-12-29 · 2</title>
 </rect>
-<rect x="1112" y="146" rx="4" width="16" height="16" fill="#21384e"><title>2026-12-30 · 0</title>
+<rect x="1112" y="146" rx="4" width="16" height="16" fill="#28c8cb"><title>2026-12-30 · 2</title>
+</rect>
+<rect x="1112" y="166" rx="4" width="16" height="16" fill="#21384e"><title>2026-12-31 · 0</title>
 </rect>
 <g transform="translate(415 154)">
 <circle cy="3" r="2.3" fill="#040d14" opacity=".55"/><circle r="2.3" fill="url(#scale)"/>
@@ -877,5 +879,5 @@
 <g transform="translate(6 7)"><circle r="4.4" fill="#ffcc56"/><ellipse rx="1.4" ry="3.9" fill="#071722"/><circle cx="1" cy="-1.7" r=".9" fill="white"/></g><circle cx="16" cy="3" r="1.1" fill="#104131"/>
 </g>
 <text x="42" y="261" fill="#abc5df" text-anchor="start" font-weight="600" font-size="16">28 Dec 2025</text>
-<text x="1158" y="261" fill="#abc5df" text-anchor="end" font-weight="600" font-size="16">30 Dec 2026</text>
+<text x="1158" y="261" fill="#abc5df" text-anchor="end" font-weight="600" font-size="16">31 Dec 2026</text>
 </g></svg>
