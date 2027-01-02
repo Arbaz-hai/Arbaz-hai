@@ -4,8 +4,8 @@
 <path d="M736 32V360" stroke="#334b61"/>
 <g font-family="Arial, sans-serif">
 <text x="36" y="50" font-size="25" fill="#eef7ff" font-weight="700" text-anchor="start">Monthly contributions</text>
-<text x="36" y="99" font-size="41" fill="#7ee5ed" font-weight="700" text-anchor="start">521</text>
-<text x="694" y="94" font-size="17" fill="#b9cfdf" font-weight="400" text-anchor="end">Feb 2026 - 01 Jan 2027</text>
+<text x="36" y="99" font-size="41" fill="#7ee5ed" font-weight="700" text-anchor="start">530</text>
+<text x="694" y="94" font-size="17" fill="#b9cfdf" font-weight="400" text-anchor="end">Feb 2026 - 02 Jan 2027</text>
 <rect x="44" y="293" width="32" height="0" rx="5" fill="#64c6de"/>
 <text x="60" y="281" font-size="16" fill="#e3f2fa" font-weight="600" text-anchor="middle">0</text>
 <text x="60" y="320" font-size="16" fill="#b9cfdf" font-weight="400" text-anchor="middle">Feb</text>
@@ -39,8 +39,8 @@
 <rect x="594" y="150" width="32" height="143" rx="5" fill="#64c6de"/>
 <text x="610" y="138" font-size="16" fill="#e3f2fa" font-weight="600" text-anchor="middle">191</text>
 <text x="610" y="320" font-size="16" fill="#b9cfdf" font-weight="400" text-anchor="middle">Dec</text>
-<rect x="649" y="293" width="32" height="0" rx="5" fill="#82ecc2"/>
-<text x="665" y="281" font-size="16" fill="#e3f2fa" font-weight="600" text-anchor="middle">0</text>
+<rect x="649" y="286" width="32" height="7" rx="5" fill="#82ecc2"/>
+<text x="665" y="274" font-size="16" fill="#e3f2fa" font-weight="600" text-anchor="middle">9</text>
 <text x="665" y="320" font-size="16" fill="#b9cfdf" font-weight="400" text-anchor="middle">Jan</text>
 <text x="36" y="363" font-size="16" fill="#b9cfdf" font-weight="400" text-anchor="start">The last bar shows the current month to date.</text>
 <text x="769" y="50" font-size="25" fill="#eef7ff" font-weight="700" text-anchor="start">Languages by file size</text>
